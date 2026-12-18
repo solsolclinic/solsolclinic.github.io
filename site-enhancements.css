@@ -1,0 +1,21 @@
+/* Solsol Clinic shared conversion and accessibility layer */
+:root{--site-ink:#26352b;--site-green:#426f50;--site-green-2:#5f9470;--site-line:#dfe9e1;--site-paper:#fff}
+.skip-link{position:absolute;left:14px;top:-60px;z-index:3000;padding:10px 16px;background:#fff;color:#23452e;border:2px solid #426f50;border-radius:8px;font-weight:700}
+.skip-link:focus{top:12px}
+:focus-visible{outline:3px solid #d18b32!important;outline-offset:3px}
+.site-cta{position:fixed;right:24px;bottom:22px;z-index:1500;display:flex;align-items:center;gap:8px;padding:8px;background:rgba(255,255,255,.96);border:1px solid var(--site-line);border-radius:18px;box-shadow:0 10px 34px rgba(27,50,32,.16);backdrop-filter:blur(12px)}
+.site-cta a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 17px;border-radius:12px;background:#f1f6f2;color:#315c3d;font-size:14px;font-weight:800;white-space:nowrap}
+.site-cta a.primary{background:#426f50;color:#fff}
+.site-cta a:hover{filter:brightness(.96);transform:translateY(-1px)}
+.site-footer-quick{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0;padding-top:18px;border-top:1px solid var(--site-line)}
+.site-footer-quick a{color:#426f50;font-weight:750;text-decoration:underline;text-underline-offset:3px}
+nav.menu{scrollbar-width:thin}
+@media(max-width:760px){
+ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+ .site-cta{left:0;right:0;bottom:0;gap:7px;padding:9px 12px calc(9px + env(safe-area-inset-bottom));border:0;border-top:1px solid var(--site-line);border-radius:0;background:rgba(255,255,255,.98);box-shadow:0 -6px 24px rgba(27,50,32,.10)}
+ .site-cta a{flex:1;min-width:0;min-height:48px;padding:0 8px;border-radius:10px;font-size:13px}
+ nav.menu{display:flex!important;gap:10px!important;overflow-x:auto;white-space:nowrap;padding:10px 0;scrollbar-width:none}
+ nav.menu::-webkit-scrollbar{display:none}
+ .site-footer-quick{gap:14px}
+}
+@media(prefers-reduced-motion:reduce){.site-cta a{transition:none!important}}
