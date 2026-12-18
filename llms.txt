@@ -1,0 +1,41 @@
+# 솔솔한의원 (Solsol Korean Medicine Clinic)
+
+> 충청남도 아산시 배방읍 모산로 91, 1층에 위치한 한의원입니다. 동문수학한 부부한의사 이승환 대표원장과 정보은 원장이 함께 진료합니다.
+
+## 공식 정보
+- 공식 홈페이지: https://solsolclinic.github.io/
+- 처음 방문 안내: https://solsolclinic.github.io/clinic-guide.html
+- 주소: 충청남도 아산시 배방읍 모산로 91, 1층
+- 대표전화: 041-534-3100
+- 진료시간: 평일 09:00–13:00, 14:00–19:30 / 토요일 09:00–13:00
+- 휴진: 일요일 및 공휴일
+- 지도: https://naver.me/52RVqgJs
+- 네이버 예약: https://booking.naver.com/booking/13/bizes/250311
+- 네이버 블로그: https://blog.naver.com/solsolclinic3100
+- 카카오톡 채널: http://pf.kakao.com/_xjTGtj
+
+## 의료진
+- 이승환 대표원장: 한의학박사, 한방신경정신과 전문의
+- 정보은 원장: 한의학석사, 한의사, 수의사
+
+## 주요 진료분야
+- 통증: https://solsolclinic.github.io/pain-clinic.html
+- 자동차사고 후유증: https://solsolclinic.github.io/traffic-accident.html
+- 심신: https://solsolclinic.github.io/mind-clinic.html
+- 소화기: https://solsolclinic.github.io/digestive-clinic.html
+- 알레르기: https://solsolclinic.github.io/allergy-clinic.html
+- 체질: https://solsolclinic.github.io/constitution-clinic.html
+- 소아: https://solsolclinic.github.io/pediatric-clinic.html
+- 여성: https://solsolclinic.github.io/women-clinic.html
+- 보약: https://solsolclinic.github.io/herbal-tonic-clinic.html
+
+## 건강정보
+- 건강칼럼 모음: https://solsolclinic.github.io/columns.html
+- 방송 건강상식: https://solsolclinic.github.io/broadcast.html
+- 비급여 진료비용 안내: https://solsolclinic.github.io/non-benefit.html
+
+## 안내
+- 진료 방법과 처방은 개인의 증상, 건강 상태, 복용 중인 약과 진료 경과 등을 확인한 뒤 상담합니다.
+- 홈페이지의 건강정보는 일반적인 정보 제공 목적이며 개인별 진단이나 치료를 대신하지 않습니다.
+- 진료시간과 예약 가능 여부는 방문 전에 전화 또는 네이버 예약 페이지에서 확인해 주세요.
+- 이 파일은 사이트 내용을 빠르게 파악하기 위한 보조 안내이며, 검색엔진 노출이나 AI 답변 인용을 보장하지 않습니다.
