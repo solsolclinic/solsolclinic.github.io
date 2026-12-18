@@ -50,3 +50,12 @@ nav.menu{scrollbar-width:thin}
 @media(min-width:761px) and (max-width:1050px){
  .top nav{gap:12px;font-size:13px}
 }
+
+
+/* Clear next-step links in the mind-clinic hero */
+.hero-quick-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hero-quick-links a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;font-size:14px;font-weight:800;text-decoration:none}
+.hero-quick-primary{background:#426f50;color:#fff!important}
+.hero-quick-secondary{background:#f1f6f2;color:#315c3d!important;border:1px solid #dfe9e1}
+.hero-quick-links a:hover{transform:translateY(-1px);filter:brightness(.98)}
+@media(max-width:650px){.hero-quick-links{display:grid;grid-template-columns:1fr}.hero-quick-links a{width:100%;min-height:48px}}
