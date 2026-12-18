@@ -22,6 +22,7 @@
 - 통증: https://solsolclinic.github.io/pain-clinic.html
 - 자동차사고 후유증: https://solsolclinic.github.io/traffic-accident.html
 - 심신: https://solsolclinic.github.io/mind-clinic.html
+- 공황장애 건강정보: https://solsolclinic.github.io/panic-clinic.html
 - 소화기: https://solsolclinic.github.io/digestive-clinic.html
 - 알레르기: https://solsolclinic.github.io/allergy-clinic.html
 - 체질: https://solsolclinic.github.io/constitution-clinic.html
