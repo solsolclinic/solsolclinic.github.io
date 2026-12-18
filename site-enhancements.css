@@ -19,3 +19,11 @@ nav.menu{scrollbar-width:thin}
  .site-footer-quick{gap:14px}
 }
 @media(prefers-reduced-motion:reduce){.site-cta a{transition:none!important}}
+
+/* Homepage trust strip */
+.home-trust-strip{padding:20px 0;background:#fff;border-bottom:1px solid #e1e9e3}
+.home-trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.home-trust-grid>div{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:10px 8px;text-align:center}
+.home-trust-grid strong{color:#426f50;font-size:16px;font-weight:850}
+.home-trust-grid span{color:#687169;font-size:12px}
+@media(max-width:650px){.home-trust-grid{grid-template-columns:repeat(2,1fr);gap:4px}.home-trust-grid>div{padding:9px 5px}.home-trust-grid strong{font-size:14px}.home-trust-grid span{font-size:11px}}
