@@ -209,3 +209,24 @@
 @media(max-width:650px) {
  .ss-listing .column-grid,.ss-listing .video-grid {grid-template-columns:1fr}
 }
+@media(max-width:760px) {
+ .ss-jump a[href="#contact"] {display:none}
+ .ss-filters {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;max-width:475px}
+ .ss-filters button {font-size:14px;padding:4px;letter-spacing:-.04em}
+ .ss-panel .ss-address {gap:8px;justify-content:space-between;font-size:clamp(14px,3.7vw,16px);letter-spacing:-.045em}
+ .ss-panel .ss-address button.ss-copy {font-size:13px;min-height:36px;padding-inline:9px;gap:3px}
+ .ss-panel .ss-arrival {align-items:flex-start}
+ .ss-panel .ss-arrival img {width:29%;border-radius:12px;align-self:center}
+ .ss-panel .ss-arrival li {padding-inline:0}
+ .ss-panel .ss-arrival small {font-size:13px}
+ .ss-panel .ss-arrival ul {padding-inline-start:1em}
+ .ss-panel .ss-arrival strong {display:inline-block}
+}
+@media(max-width:360px) {
+ .ss-visit .ss-panel {padding:17px 14px}
+ .ss-panel .ss-address button.ss-copy .ss-ico {display:none}
+ .ss-jump a {font-size:13px;padding:5px 9px}
+ .ss-panel .ss-arrival {display:block}
+ .ss-panel .ss-arrival img {display:none}
+ .ss-panel .ss-ctas a.ss-btn {padding:0 .48em;font-size:13px}
+}

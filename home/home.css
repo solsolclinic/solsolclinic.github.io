@@ -566,7 +566,7 @@ h1, h2, .section-head h2, .feature-grid h3 {font-family:var(--title);font-weight
 .ico {width:1.3em;height:1.3em;flex:none;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linejoin:round;stroke-linecap:round;vertical-align:middle}
 .ic-next {width:.95em;height:.95em;stroke-width:2.1}
 .wrap {width:min(89%,1140px);margin:0 auto}
-.pill {display:inline-flex;justify-content:center;gap:.46em;min-height:2.72em;padding:0 1em;background:var(--paper);border-radius:3em;border:1px solid #567443;color:var(--pine);box-shadow:0 2px 5px #22350b19;font-size:clamp(14px,1.25vw,17px);white-space:nowrap;font-weight:700;letter-spacing:-.045em;transition:transform .2s,box-shadow .2s}
+.pill {display:inline-flex;align-items:center;justify-content:center;gap:.46em;min-height:2.72em;padding:0 1em;background:var(--paper);border-radius:3em;border:1px solid #567443;color:var(--pine);box-shadow:0 2px 5px #22350b19;font-size:clamp(14px,1.25vw,17px);white-space:nowrap;font-weight:700;letter-spacing:-.045em;transition:transform .2s,box-shadow .2s}
 .pill:hover {transform:translateY(-2px);box-shadow:0 4px 10px #0a1b111e}
 .solid {background:#235718;color:#fffef5;border-color:#235718}
 .yellow {background:#ffe553;color:#35291c;border-color:#f8da3f}
@@ -584,7 +584,7 @@ h1, h2, .section-head h2, .feature-grid h3 {font-family:var(--title);font-weight
 .intro h1 {margin:.16em 0 0;line-height:1.31;font-size:clamp(34px,3.39vw,46px);letter-spacing:-.05em;white-space:nowrap;text-shadow:0 3px 6px #0e200aac}
 .intro h1 strong {font-size:1.54em;font-weight:700;line-height:1.23;letter-spacing:-.045em}
 .intro-text {margin:.72em 0 1em .25em;font-size:clamp(16px,1.45vw,19px);font-weight:500;line-height:1.42;letter-spacing:-.018em}
-.intro-actions {gap:clamp(7px,.8vw,12px);text-shadow:none}
+.intro-actions {display:flex;align-items:center;gap:clamp(7px,.8vw,12px);text-shadow:none}
 .intro-actions .pill {font-size:clamp(14px,1.35vw,18px);min-height:2.86em;padding:0 .96em;border-color:#fdfcf4e3;box-shadow:0 2px 6px #18311238}
 .intro-actions .yellow {background:#ffea71;border-color:#fff1aa}
 .intro-actions .pill:not(.yellow,.solid) {color:#3e4e26}
@@ -679,7 +679,6 @@ h1, h2, .section-head h2, .feature-grid h3 {font-family:var(--title);font-weight
 
 /* Visit details, services and story */
 :root {--green-deep:#385e2c;--green-main:#52743e;--green-pale:#fcfcf6;--line:#e4e7d8;--sub:#525d4b}
-.intro-actions {display:flex;align-items:center}
 .intro-text {line-height:1.58}
 .value-grid a {display:block}
 .value-grid a:hover h2,.value-grid a:focus-visible h2 {text-decoration:underline;text-underline-offset:4px;color:var(--pine)}
@@ -774,4 +773,19 @@ h1, h2, .section-head h2, .feature-grid h3 {font-family:var(--title);font-weight
  .doctor-badges span {font-size:11.5px}
  .health-panel nav {gap:8px}
  .health-panel .ss-btn {padding:0 .6em}
+}
+.couple {padding-block:clamp(36px,4vw,62px);grid-template-columns:44% 56%}
+.couple img {width:92%;aspect-ratio:1.52;object-fit:cover;object-position:center 35%;border-radius:22px;justify-self:start;align-self:center;box-shadow:0 4px 20px #26360513}
+.couple-copy {padding:0 0 0 3%}
+.couple-copy .story {max-width:32em}
+.slide-caption {padding:14px 18px}
+.slide-caption strong {margin:0}
+@media(max-width:760px) {
+ .couple {padding-block:36px}
+ .couple-copy {padding:0 8px}
+ .couple img {width:min(97%,440px);margin-top:20px}
+ .intro-text {margin-bottom:6px}
+ .value-grid {padding:14px 0 17px}
+ .value-grid h2 {margin:3px 0}
+ .value-grid p {font-size:clamp(12.5px,3.4vw,16px)}
 }
