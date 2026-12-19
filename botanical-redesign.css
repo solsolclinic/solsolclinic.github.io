@@ -60,7 +60,7 @@ section{padding:88px 0;scroll-margin-top:88px}
 .home-trust-grid span{color:rgba(255,255,255,.72)}
 .philosophy{background:#f7f5ed}
 .philosophy-card{position:relative;overflow:hidden;background:linear-gradient(115deg,#e9eee5,#f7f6ef 68%);border:1px solid #e0e4d9;border-radius:5px 30px 5px 30px;padding:clamp(30px,5vw,60px);box-shadow:0 12px 38px rgba(44,65,48,.05)}
-.philosophy-card:after{content:"";position:absolute;right:8px;top:50%;transform:translateY(-50%);width:min(38%,330px);aspect-ratio:1;background:url("celadon-pattern.svg") center/contain no-repeat;opacity:.18;pointer-events:none}
+.philosophy-card:after{content:"";display:none;}
 .philosophy-title,.philosophy-text{position:relative;z-index:1}
 .philosophy-title h2{font-size:clamp(30px,3.8vw,46px);line-height:1.5}
 .story-title{color:#45654c}
@@ -143,7 +143,7 @@ footer a{color:#fff}
 
 /* Korean celadon-inspired visual identity: stronger, unmistakable but quiet */
 .hero{background:#eef3ed!important;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0;background:url("celadon-pattern.svg") no-repeat right 4% center/ min(49vw,610px) auto,linear-gradient(115deg,#edf3ed 0%,#f7f6ee 62%,#e5eee8 100%)!important;opacity:.92;z-index:-1}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,#edf3ed 0%,#f7f6ee 62%,#e5eee8 100%)!important;opacity:.92;z-index:-1}
 .hero:after{display:none!important}
 .hero-grid{display:grid!important;grid-template-columns:1fr 1.05fr!important;gap:clamp(28px,5vw,72px)!important;min-height:590px!important;padding:26px 0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important}
 .hero-copy{padding:44px 10px 44px 0!important}
@@ -158,7 +158,7 @@ footer a{color:#fff}
 .home-journey{background:#edf2eb!important}
 .home-trust-strip{background:#315b49!important}
 .philosophy-card{background:linear-gradient(120deg,#e9f0e9,#f7f5ed)!important}
-.philosophy-card:after{width:min(38%,330px)!important;aspect-ratio:1!important;background:url("celadon-pattern.svg") center/contain no-repeat!important;opacity:.18!important}
+.philosophy-card:after{content:"";display:none;}
 .doctor-card,.treatment-card,.health-card,.info-card{border-color:#dce7df!important}
 @media(max-width:800px){
  .hero-grid{grid-template-columns:1fr!important;min-height:0!important;padding:0!important;gap:18px!important}
