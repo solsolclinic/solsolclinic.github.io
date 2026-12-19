@@ -168,3 +168,74 @@ footer a{color:#fff}
  .hero-image img{height:278px!important;min-height:278px!important;border-radius:0 45px 0 45px!important}
 }
 @media(max-width:480px){.hero-image{height:245px!important;min-height:245px!important}.hero-image img{height:223px!important;min-height:223px!important}}
+
+
+/* 2026-12 Korean traditional homepage direction: celadon + hanok, no crane motif */
+.hero.hero-korean{
+  position:relative!important;
+  isolation:isolate;
+  min-height:590px!important;
+  padding:0!important;
+  overflow:hidden!important;
+  background:#315e50 url("korean-celadon-hero.svg") center center/cover no-repeat!important;
+}
+.hero.hero-korean:before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(90deg,rgba(25,65,53,.76) 0%,rgba(35,79,65,.58) 38%,rgba(35,79,65,.08) 76%,rgba(35,79,65,.02) 100%)!important;
+}
+.hero.hero-korean:after{display:none!important}
+.hero.hero-korean .container{width:min(calc(100% - 56px),1320px)!important}
+.hero.hero-korean .hero-grid{
+  display:block!important;min-height:590px!important;padding:70px 0 78px!important;
+  background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+}
+.hero.hero-korean .hero-copy{max-width:670px;padding:0!important;display:flex;align-items:flex-start}
+.hero.hero-korean .hero-kicker{color:#e4e8d4!important;font-size:16px!important;letter-spacing:.04em;margin-bottom:15px}
+.hero.hero-korean .couple-label{color:#f4f1df!important;background:rgba(237,241,222,.14)!important;border:1px solid rgba(239,239,214,.4)!important}
+.hero.hero-korean h1{
+ color:#fffbed!important;font-family:"Noto Serif KR","Nanum Myeongjo",serif!important;
+ font-size:clamp(43px,5.3vw,68px)!important;line-height:1.35!important;letter-spacing:-.045em!important;
+ text-shadow:0 2px 18px rgba(12,42,32,.22);margin:0 0 22px!important;
+}
+.hero.hero-korean .hero-description{color:#f2f1e5!important;font-size:18px!important;line-height:1.9!important;text-shadow:0 1px 8px rgba(0,0,0,.2)}
+.hero.hero-korean .hero-buttons{margin-top:28px!important;gap:12px!important}
+.hero.hero-korean .hero-buttons .button{min-height:48px;border-radius:999px;padding:0 23px!important}
+.hero.hero-korean .hero-buttons .button:first-child{background:#f5f0dc!important;color:#234d3d!important;border-color:#f5f0dc!important}
+.hero.hero-korean .hero-buttons .button.light{background:rgba(250,248,237,.92)!important;color:#234d3d!important;border-color:#e6e2cf!important}
+.hero.hero-korean .hero-buttons .button.soft{background:rgba(37,79,64,.65)!important;color:#fff!important;border-color:rgba(240,241,220,.65)!important}
+.home-couple{padding:0!important;background:#f5f1e5!important}
+.home-couple-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:0;max-width:1240px!important;padding:48px 0}
+.home-couple-photo{display:grid;grid-template-columns:1fr 1fr;gap:0;min-height:390px;overflow:hidden;border-radius:4px 70px 4px 70px;border:8px solid #e4e6d5;box-shadow:0 18px 45px rgba(36,67,51,.14);background:#dce4d6}
+.home-couple-photo img{display:block;width:100%;height:390px;object-fit:cover;object-position:center top;min-width:0}
+.home-couple-photo img+img{border-left:3px solid #e4e6d5}
+.home-couple-copy{padding:38px 7% 38px 9%;color:#314b3b}
+.home-couple-copy h2{font-family:"Noto Serif KR","Nanum Myeongjo",serif;font-size:clamp(30px,3.3vw,43px);line-height:1.45;letter-spacing:-.04em;margin:10px 0 18px}
+.home-couple-copy p:not(.section-kicker){font-size:16px;line-height:1.95;color:#566457;margin-bottom:25px}
+.home-couple-copy .section-kicker{color:#67836a}
+@media(max-width:800px){
+ .hero.hero-korean{min-height:570px!important;background-position:58% center!important}
+ .hero.hero-korean:before{background:linear-gradient(90deg,rgba(25,65,53,.82),rgba(35,79,65,.55) 70%,rgba(35,79,65,.18))!important}
+ .hero.hero-korean .container{width:calc(100% - 36px)!important}
+ .hero.hero-korean .hero-grid{min-height:570px!important;padding:66px 0 58px!important}
+ .hero.hero-korean .hero-copy{max-width:560px}
+ .hero.hero-korean h1{font-size:clamp(38px,9vw,52px)!important}
+ .hero.hero-korean .hero-description{font-size:15px!important}
+ .hero.hero-korean .hero-buttons{display:flex!important;flex-wrap:wrap}
+ .hero.hero-korean .hero-buttons .button{font-size:13px!important;padding:0 16px!important}
+ .home-couple-grid{grid-template-columns:1fr;gap:0;padding:28px 0 36px}
+ .home-couple-photo{min-height:280px;height:280px;border-radius:4px 48px 4px 48px;border-width:6px}
+ .home-couple-photo img{height:280px}
+ .home-couple-copy{padding:26px 10px 8px}
+ .home-couple-copy h2{font-size:29px}
+ .home-couple-copy p:not(.section-kicker){font-size:14px}
+}
+@media(max-width:480px){
+ .hero.hero-korean{min-height:570px!important;background-position:61% center!important}
+ .hero.hero-korean .hero-grid{min-height:570px!important;padding:55px 0 45px!important}
+ .hero.hero-korean .hero-kicker{font-size:13px!important}
+ .hero.hero-korean h1{font-size:39px!important}
+ .hero.hero-korean .hero-buttons{display:grid!important;grid-template-columns:1fr 1fr!important}
+ .hero.hero-korean .hero-buttons .button{width:100%;font-size:12px!important;padding:0 8px!important}
+ .home-couple-photo{height:240px;min-height:240px}
+ .home-couple-photo img{height:240px}
+}
