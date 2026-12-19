@@ -32,16 +32,87 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.85;word-break:keep-all}a{color:var(--green);text-underline-offset:3px}.wrap{width:min(900px,calc(100% - 36px));margin:auto}header{background:#fff;border-bottom:1px solid var(--line)}.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-weight:900;color:var(--green);text-decoration:none;font-size:19px}.nav a{font-size:14px;font-weight:700;text-decoration:none}.hero{padding:62px 0 54px;background:linear-gradient(135deg,#f7fbf7,#eaf4ec)}.crumb{font-size:13px;color:var(--sub);margin-bottom:22px}.eyebrow{font-size:13px;font-weight:800;color:var(--green);letter-spacing:.08em}.hero h1{font-size:clamp(34px,6vw,52px);line-height:1.35;letter-spacing:-2px;margin:12px 0 18px}.lead{font-size:18px;color:#536057;max-width:760px}.note{padding:18px 22px;background:#fff;border:1px solid var(--line);border-radius:14px;margin-top:25px;color:#59645b}.toc{padding:24px 28px;background:#fff;border:1px solid var(--line);border-radius:18px;margin:34px auto}.toc strong{display:block;margin-bottom:10px}.toc ul{margin:0;padding-left:20px;columns:2}.toc li{padding:3px 0}.toc a{text-decoration:none}.content{padding:48px 0}.section{padding:34px 0;border-bottom:1px solid var(--line);scroll-margin-top:20px}.section:last-child{border:0}.section h2{font-size:clamp(24px,4vw,32px);line-height:1.45;letter-spacing:-1px;margin:0 0 18px}.section h3{font-size:20px;color:var(--green);margin:28px 0 10px}.section p{margin:0 0 15px}.callout{padding:22px 24px;background:var(--soft);border-left:4px solid var(--green);border-radius:0 14px 14px 0;margin:22px 0}.warning{padding:20px 22px;background:#fff7ec;border:1px solid #eee0c8;border-radius:14px;margin:22px 0;color:#5f5749}.steps{padding-left:23px}.steps li{padding:4px 0}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:20px 0}.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px}.card h3{margin:0 0 8px}.card p{margin:0;color:var(--sub);font-size:15px}.faq details{padding:19px 0;border-bottom:1px solid var(--line)}.faq summary{font-weight:800;cursor:pointer}.faq p{margin:12px 0 0;color:var(--sub)}.contact{margin:30px 0;padding:34px;background:#fff;border:1px solid var(--line);border-radius:20px;text-align:center}.btn{display:inline-flex;padding:12px 20px;margin:8px 5px;border-radius:999px;background:var(--green);color:white;text-decoration:none;font-weight:800}.btn.alt{background:var(--soft);color:var(--green)}footer{padding:35px 0 110px;background:#f0f5f0;color:var(--sub);font-size:13px}.disclaimer{font-size:13px;color:#727b74}.site-cta{position:fixed;right:20px;bottom:18px;z-index:20;display:flex;gap:7px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 8px 25px #0002}.site-cta a{padding:9px 13px;background:var(--soft);border-radius:10px;text-decoration:none;font-size:13px;font-weight:800}.site-cta a:first-child{background:var(--green);color:white}
 @media(max-width:650px){.toc ul{columns:1}.cards{grid-template-columns:1fr}.hero{padding:42px 0}.lead{font-size:16px}.site-cta{left:0;right:0;bottom:0;justify-content:space-around;border-radius:14px 14px 0 0}.site-cta a{flex:1;text-align:center}footer{padding-bottom:100px}}
 </style>
-<link rel="stylesheet" href="site-enhancements.css">
-  <link rel="stylesheet" href="storybrand.css">
+
+  
+
+<link rel="stylesheet" href="home/details.css?v=20261219-6">
+<link rel="stylesheet" href="home/common.css?v=20261219-6">
+<script src="home/common.js?v=20261219-6" defer></script>
 </head>
-<body>
-<a class="skip-link" href="#main-content">본문 바로가기</a>
-<header><div class="wrap nav"><a class="brand" href="index.html">솔솔한의원</a><nav><a href="mind-clinic.html">심신클리닉</a>　<a href="clinic-guide.html">처음 방문 안내</a></nav></div></header>
+<body id="top" class="ss-detail ss-care ss-p-panic-clinic">
+<a class="ss-skip" href="#main-content">본문 바로가기</a>
+<svg class="ss-defs" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <symbol id="i-phone" viewBox="0 0 24 24">
+   <path d="M8.4 10.5a15 15 0 0 0 5.2 5.1l2.3-2.2a1.1 1.1 0 0 1 1.5-.1l4 3a1.4 1.4 0 0 1 .3 1.9l-2 2.5c-1.2 1.5-3.6 1.1-5.8.2A23 23 0 0 1 3.1 10.1C2 7.6 1.9 5.5 3.3 4.2l2.5-1.9a1.3 1.3 0 0 1 1.9.3l3 4a1.2 1.2 0 0 1-.1 1.6Z"/>
+  </symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24">
+   <rect x="2.5" y="4.5" width="19" height="17" rx="2.2"/><path d="M7.5 2v5m9-5v5M3 9.5h18M7.3 13.7h.3m4.3 0h.3m4.3 0h.3M7.3 17.5h.3m4.3 0h.3m4.3 0h.3"/>
+  </symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24">
+   <path d="M12 22S3.5 14 3.5 9.6a8.5 8.5 0 0 1 17 0C20.5 14 12 22 12 22Z"/><circle cx="12" cy="9.6" r="3.35"/>
+  </symbol>
+  <symbol id="i-kakao" viewBox="0 0 24 24">
+   <path fill="currentColor" stroke="none" d="M12 2.6C5.92 2.6 1 6.41 1 11.1c0 3.07 2.1 5.75 5.3 7.24l-1.15 4.15c-.1.38.14.54.45.33l5.01-3.27q.68.06 1.39.06c6.08 0 11-3.81 11-8.51S18.08 2.6 12 2.6"/>
+  </symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.2"/><path d="m10.7 8 4 4-4 4"/></symbol>
+  <symbol id="i-car" viewBox="0 0 32 24">
+   <path d="M5 18H3a1.6 1.6 0 0 1-1.5-1.6v-4.6c0-1.8 1.3-3 3.1-3l3.6-4.7A3 3 0 0 1 10.6 3H21a3.3 3.3 0 0 1 2.6 1.2l4 4.9q2.9.6 2.9 3.6V17c0 .7-.5 1-1.4 1H27m-16 0h10M5 9h22"/><circle cx="8" cy="18" r="2.9"/><circle cx="24" cy="18" r="2.9"/>
+  </symbol>
+  <symbol id="i-pair" viewBox="0 0 28 24">
+   <path d="M2 21v-3a6.7 6.7 0 0 1 13.4 0v3m3.2-9.5a6.6 6.6 0 0 1 7.4 6.6V21"/><circle cx="8.7" cy="6.8" r="4.5"/><path d="M17 2.9a4.5 4.5 0 1 1 0 7.9"/>
+  </symbol>
+  <symbol id="i-degree" viewBox="0 0 28 24">
+   <path d="M1 9 14 2l13 7-13 7Zm5 3v6q8 5 16 0v-6M27 9v9"/>
+  </symbol>
+  <symbol id="i-stethoscope" viewBox="0 0 24 24">
+   <path d="M6 3H3v5a6 6 0 0 0 12 0V3h-3M9 14v2.5a5.5 5.5 0 0 0 11 0V13M6 2v2m6-2v2"/><circle cx="20" cy="10.5" r="2.5"/>
+  </symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.5"/><path d="m16 16 5.4 5.4"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.8"/><path d="M4.5 15.5q-2-.5-2-2.5V5.5q0-3 3-3h7.8q2 0 2.4 2.2"/></symbol>
+  <symbol id="i-parking" viewBox="0 0 24 24"><rect x="2.75" y="2.75" width="18.5" height="18.5" rx="5"/><path d="M9.2 17.25V7h3.5a3 3 0 1 1 0 6H9.2"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3m-7.5 8L12 3l7.5 8"/></symbol>
+ </defs>
+</svg>
+
+<header class="ss-head" id="clinic-head">
+  <div class="ss-navbar ss-width">
+    <a class="ss-brand" aria-label="솔솔한의원 홈" href="index.html"><span></span><span></span></a>
+    <nav class="ss-wide" aria-label="주요 메뉴">
+      <div><a href="index.html#philosophy">솔솔한의원</a><div class="ss-sub"><a href="index.html#philosophy">한의원 이야기</a><a href="index.html#clinic-gallery">한의원 둘러보기</a><a href="index.html#book">두 원장의 책</a></div></div>
+      <div><a href="index.html#doctors">의료진</a></div>
+      <div><a href="index.html#treatments">진료분야</a><div class="ss-sub"><a href="index.html#treatments">전체 진료분야</a><a href="mind-clinic.html">마음건강 · 수면</a><a href="digestive-clinic.html">소화기</a><a href="pain-clinic.html">두통 · 통증</a><a href="traffic-accident.html">자동차사고</a></div></div>
+      <div><a href="clinic-guide.html">진료시간 · 위치</a><div class="ss-sub"><a href="clinic-guide.html">처음 오시는 분</a><a href="clinic-guide.html#directions">오시는 길 · 주차</a><a href="non-benefit.html">비급여 진료비용</a></div></div>
+      <div><a href="health-library.html">건강정보</a><div class="ss-sub"><a href="health-library.html">건강정보 찾기</a><a href="columns.html">건강칼럼</a><a href="oriental-medicine-qa.html">한의학 Q&amp;A</a><a href="broadcast.html">방송 건강상식</a></div></div>
+    </nav>
+    <div class="ss-contact">
+      <a class="ss-search" aria-label="건강정보 검색" href="health-library.html" title="건강정보 검색"><svg class="ss-ico ss-search" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg></a>
+      <a class="ss-btn ss-link-phone" href="tel:0415343100"><svg class="ss-ico ss-phone" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>전화 문의</a><a class="ss-btn ss-link-calendar" href="https://map.naver.com/p/entry/place/1505214096?placePath=%2Fbooking" target="_blank" rel="noopener noreferrer"><svg class="ss-ico ss-calendar" aria-hidden="true" focusable="false"><use href="#i-calendar"></use></svg>네이버 예약</a>
+      <a href="clinic-guide.html#hours" class="ss-hours"><svg class="ss-ico ss-clock" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>진료시간</a>
+      <button type="button" id="mobileMenuButton" class="ss-toggle" aria-controls="mobileMenu" aria-expanded="false" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
+    </div>
+    <nav class="ss-mobile" id="mobileMenu" aria-label="전체 메뉴">
+      <a href="index.html#treatments">전체 진료분야</a>
+      <a href="clinic-guide.html">처음 오시는 분</a>
+      <a href="index.html#doctors">의료진 소개</a>
+      <a href="clinic-guide.html#directions">오시는 길 · 주차</a>
+      <a href="index.html#philosophy">한의원 이야기</a>
+      <a href="non-benefit.html">비급여 진료비용</a>
+      <a href="index.html#clinic-gallery">한의원 둘러보기</a>
+      <a href="health-library.html">건강정보 찾기</a>
+      <a href="columns.html">건강칼럼</a>
+      <a href="oriental-medicine-qa.html">한의학 Q&amp;A</a>
+      <a href="index.html#book">두 원장의 책</a>
+      <a href="broadcast.html">방송 건강상식</a>
+    </nav>
+  </div>
+</header>
+
 <main id="main-content">
 <section class="hero"><div class="wrap">
 <div class="crumb"><a href="index.html">솔솔한의원</a> › <a href="mind-clinic.html">심신클리닉</a> › 공황장애</div>
-<div class="eyebrow">PANIC &amp; ANXIETY</div>
 <h1>공황장애,<br>불안을 이해하고 다루는 법을 배웁니다.</h1>
 <p class="lead">갑자기 심장이 뛰고 숨이 답답해지는 경험은 무척 두려울 수 있습니다. 공황장애를 이해하려면 발작 순간의 증상뿐 아니라, 다시 발작이 생길지 모른다는 걱정과 그로 인해 달라진 생활까지 함께 살펴볼 필요가 있습니다.</p>
 <div class="note">이 페이지는 솔솔한의원 이승환 대표원장이 진료 경험과 한방신경정신과 관점에서 정리한 일반 건강정보입니다. 개인의 진단이나 치료를 대신하지 않습니다.</div>
@@ -95,11 +166,33 @@
 <details><summary>정신건강의학과 약을 복용 중인데 한의원 진료를 받아도 되나요?</summary><p>현재 복용 중인 약과 건강 상태를 의료진에게 알려주세요. 병행 여부와 주의사항을 확인해야 하며, 처방약을 임의로 중단하거나 변경해서는 안 됩니다.</p></details>
 <details><summary>공황장애는 완전히 없어져야 회복인가요?</summary><p>회복의 모습은 사람마다 다릅니다. 증상을 이해하고 적절한 치료를 받으며, 불안이 생겨도 일상생활을 이어갈 수 있는 방법을 익히는 과정이 중요합니다.</p></details>
 </section>
-<div class="contact"><h2>몸과 마음의 불편을 함께 상담하고 싶으시다면</h2><p>현재 증상과 생활의 변화를 차분히 이야기해 주세요.</p><a class="btn" href="tel:0415343100">전화 문의 041-534-3100</a><a class="btn alt" href="https://map.naver.com/p/entry/place/1505214096?placePath=%2Fbooking" target="_blank" rel="noopener">네이버 예약</a><a class="btn alt" href="https://naver.me/52RVqgJs" target="_blank" rel="noopener">길찾기</a><p><a href="mind-clinic.html">심신클리닉 안내로 돌아가기</a></p></div>
-<p class="disclaimer">본 페이지는 일반적인 건강정보를 제공하기 위한 것으로 개인별 진단이나 치료를 대신하지 않습니다. 증상이 새롭게 발생하거나 악화되는 경우 적절한 의료기관에서 평가받으시기 바랍니다.</p>
+<section id="contact" class="ss-end">
+   <div class="ss-width">
+    <div><h2>진료 예약 · 문의</h2><a class="ss-inline" href="clinic-guide.html">진료시간과 오시는 길<svg class="ss-ico ss-next" aria-hidden="true" focusable="false"><use href="#i-next"></use></svg></a><a class="ss-inline" href="mind-clinic.html">심신클리닉 안내<svg class="ss-ico ss-next" aria-hidden="true" focusable="false"><use href="#i-next"></use></svg></a></div>
+    <div class="ss-ctas"><a class="ss-btn ss-link-phone" href="tel:0415343100"><svg class="ss-ico ss-phone" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>041-534-3100</a><a class="ss-btn ss-link-kakao" href="https://pf.kakao.com/_xjTGtj" target="_blank" rel="noopener noreferrer"><svg class="ss-ico ss-kakao" aria-hidden="true" focusable="false"><use href="#i-kakao"></use></svg>카카오톡 문의</a><a class="ss-btn ss-link-calendar" href="https://map.naver.com/p/entry/place/1505214096?placePath=%2Fbooking" target="_blank" rel="noopener noreferrer"><svg class="ss-ico ss-calendar" aria-hidden="true" focusable="false"><use href="#i-calendar"></use></svg>네이버 예약</a></div>
+   </div></section><p class="disclaimer">본 페이지는 일반적인 건강정보를 제공하기 위한 것으로 개인별 진단이나 치료를 대신하지 않습니다. 증상이 새롭게 발생하거나 악화되는 경우 적절한 의료기관에서 평가받으시기 바랍니다.</p>
 </div>
 </main>
-<footer><div class="wrap"><strong>솔솔한의원</strong><p>충청남도 아산시 배방읍 모산로 91, 1층 · 041-534-3100</p><p>평일 09:00–13:00, 14:00–19:30 · 토요일 09:00–13:00 · 일요일·공휴일 휴진</p><p><a href="clinic-guide.html">처음 방문 안내</a>　<a href="index.html">홈페이지</a></p></div></footer>
-<div class="site-cta"><a href="tel:0415343100">전화</a><a href="https://naver.me/52RVqgJs" target="_blank" rel="noopener">길찾기</a><a href="https://map.naver.com/p/entry/place/1505214096?placePath=%2Fbooking" target="_blank" rel="noopener">예약</a></div>
-  <script src="storybrand.js" defer></script>
-</body></html>
+
+<footer class="ss-foot">
+ <div class="ss-width">
+  <div class="ss-foot-top"><a class="ss-brand" href="index.html" aria-label="솔솔한의원 홈"><span></span><span></span></a>
+   <nav aria-label="하단 메뉴"><a href="clinic-guide.html">처음 방문 안내</a><a href="non-benefit.html">비급여 진료비용</a><a href="health-library.html">건강정보</a><a href="https://blog.naver.com/solsolclinic3100" target="_blank" rel="noopener noreferrer">네이버 블로그</a></nav>
+   <a class="ss-top" href="#top"><svg class="ss-ico ss-up" aria-hidden="true" focusable="false"><use href="#i-up"></use></svg>맨 위로</a>
+  </div>
+  <div class="ss-foot-middle">
+   <div><p><a href="https://naver.me/52RVqgJs" target="_blank" rel="noopener noreferrer">충남 아산시 배방읍 모산로 91, 1층</a>　<span>배방역 인근</span></p>
+    <p><span>평일 09:00 – 19:30</span>　<span>점심 13:00 – 14:00</span>　<span>토요일 09:00 – 13:00</span>　<span>일요일 · 공휴일 휴진</span></p>
+   </div>
+   <div class="ss-foot-links"><a class="ss-inline ss-link-phone" href="tel:0415343100"><svg class="ss-ico ss-phone" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>041-534-3100</a><a class="ss-inline ss-link-kakao" href="https://pf.kakao.com/_xjTGtj" target="_blank" rel="noopener noreferrer"><svg class="ss-ico ss-kakao" aria-hidden="true" focusable="false"><use href="#i-kakao"></use></svg>카카오톡 채널</a><a class="ss-inline ss-link-calendar" href="https://map.naver.com/p/entry/place/1505214096?placePath=%2Fbooking" target="_blank" rel="noopener noreferrer"><svg class="ss-ico ss-calendar" aria-hidden="true" focusable="false"><use href="#i-calendar"></use></svg>네이버 예약</a></div>
+  </div>
+  <small lang="en">© Solsol Korean Medicine Clinic.</small>
+ </div>
+</footer>
+<nav class="ss-dock" aria-label="빠른 문의"><a class="ss-tab ss-link-phone" href="tel:0415343100"><svg class="ss-ico ss-phone" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>전화 문의</a>
+  <a class="ss-tab ss-link-kakao" href="https://pf.kakao.com/_xjTGtj" target="_blank" rel="noopener noreferrer"><svg class="ss-ico ss-kakao" aria-hidden="true" focusable="false"><use href="#i-kakao"></use></svg>카카오톡</a>
+  <a class="ss-tab ss-link-pin" href="https://naver.me/52RVqgJs" target="_blank" rel="noopener noreferrer"><svg class="ss-ico ss-pin" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg>길찾기</a>
+  <a class="ss-tab ss-link-calendar" href="https://map.naver.com/p/entry/place/1505214096?placePath=%2Fbooking" target="_blank" rel="noopener noreferrer"><svg class="ss-ico ss-calendar" aria-hidden="true" focusable="false"><use href="#i-calendar"></use></svg>네이버 예약</a></nav>
+
+</body>
+</html>
