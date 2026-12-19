@@ -60,7 +60,7 @@ section{padding:88px 0;scroll-margin-top:88px}
 .home-trust-grid span{color:rgba(255,255,255,.72)}
 .philosophy{background:#f7f5ed}
 .philosophy-card{position:relative;overflow:hidden;background:linear-gradient(115deg,#e9eee5,#f7f6ef 68%);border:1px solid #e0e4d9;border-radius:5px 30px 5px 30px;padding:clamp(30px,5vw,60px);box-shadow:0 12px 38px rgba(44,65,48,.05)}
-.philosophy-card:after{content:"松";position:absolute;right:22px;top:-50px;color:rgba(88,121,91,.055);font-family:serif;font-size:230px;line-height:1;pointer-events:none}
+.philosophy-card:after{content:"";position:absolute;right:8px;top:50%;transform:translateY(-50%);width:min(38%,330px);aspect-ratio:1;background:url("celadon-pattern.svg") center/contain no-repeat;opacity:.18;pointer-events:none}
 .philosophy-title,.philosophy-text{position:relative;z-index:1}
 .philosophy-title h2{font-size:clamp(30px,3.8vw,46px);line-height:1.5}
 .story-title{color:#45654c}
