@@ -403,3 +403,36 @@ footer a{color:#fff}
  .home-values-grid h3{font-size:15px}
  .home-values-grid p{font-size:11px}
 }
+
+
+/* Contrast fix: clinic facts strip must remain light with dark readable text */
+section.home-trust-strip,
+.home-trust-strip{
+  background:#f7f5eb!important;
+  background-image:none!important;
+  color:#263b2d!important;
+  opacity:1!important;
+  filter:none!important;
+}
+section.home-trust-strip .home-trust-grid,
+.home-trust-strip .container{
+  background:transparent!important;
+  color:#263b2d!important;
+  opacity:1!important;
+}
+section.home-trust-strip .home-trust-grid>div{
+  background:transparent!important;
+  color:#263b2d!important;
+  opacity:1!important;
+}
+section.home-trust-strip .home-trust-grid strong,
+.home-trust-strip strong{
+  color:#244d32!important;
+  opacity:1!important;
+  font-weight:800!important;
+}
+section.home-trust-strip .home-trust-grid span,
+.home-trust-strip span{
+  color:#525d52!important;
+  opacity:1!important;
+}
