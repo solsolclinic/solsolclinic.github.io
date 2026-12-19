@@ -162,7 +162,7 @@ footer a{color:#fff}
 .doctor-card,.treatment-card,.health-card,.info-card{border-color:#dce7df!important}
 @media(max-width:800px){
  .hero-grid{grid-template-columns:1fr!important;min-height:0!important;padding:0!important;gap:18px!important}
- .hero:before{background:url("celadon-pattern.svg") no-repeat right -70px top 10px/300px auto,linear-gradient(135deg,#edf3ed,#f8f6ef 72%)!important}
+ .hero:before{background:linear-gradient(135deg,#edf3ed,#f8f6ef 72%)!important}
  .hero-copy{padding:34px 6px 22px!important}
  .hero-image{height:300px!important;min-height:300px!important;border-radius:4px 55px 4px 55px!important}
  .hero-image img{height:278px!important;min-height:278px!important;border-radius:0 45px 0 45px!important}
