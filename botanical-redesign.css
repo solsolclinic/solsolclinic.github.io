@@ -239,3 +239,71 @@ footer a{color:#fff}
  .home-couple-photo{height:240px;min-height:240px}
  .home-couple-photo img{height:240px}
 }
+
+
+/* 2026-12-19 homepage refresh: couple-first hero, remove hanok artwork */
+.hero.hero-korean.solsol-home-hero{
+  min-height:0!important;
+  padding:0!important;
+  background:linear-gradient(115deg,#355f50 0%,#668873 52%,#dce7d8 100%)!important;
+  overflow:hidden!important;
+}
+.hero.hero-korean.solsol-home-hero:before{
+  background:
+    radial-gradient(ellipse at 78% 25%,rgba(239,241,215,.25),transparent 42%),
+    linear-gradient(90deg,rgba(30,72,57,.82),rgba(42,88,69,.46) 58%,rgba(42,88,69,.08))!important;
+}
+.hero.hero-korean.solsol-home-hero .container{width:min(calc(100% - 56px),1320px)!important}
+.hero.hero-korean.solsol-home-hero .hero-grid{
+  display:grid!important;grid-template-columns:1fr 1.05fr!important;align-items:center!important;
+  gap:clamp(22px,4vw,56px)!important;min-height:570px!important;padding:48px 0!important;
+}
+.hero.hero-korean.solsol-home-hero .hero-copy{max-width:none!important;padding:24px 0!important}
+.hero.hero-korean.solsol-home-hero .hero-kicker{color:#f0f0dc!important;font-size:15px!important}
+.hero.hero-korean.solsol-home-hero .couple-label{
+  color:#f7f3df!important;background:rgba(255,255,255,.13)!important;
+  border:1px solid rgba(255,255,255,.38)!important;border-radius:999px!important;
+}
+.hero.hero-korean.solsol-home-hero h1{
+  color:#fffbed!important;font-size:clamp(39px,4.7vw,60px)!important;
+  text-shadow:0 2px 14px rgba(20,49,36,.22)!important;
+}
+.hero.hero-korean.solsol-home-hero .hero-description{color:#f3f3e9!important;font-size:16px!important}
+.hero.hero-korean.solsol-home-hero .hero-buttons .button:first-child{
+  background:#f5f0dc!important;color:#294d3d!important;border-color:#f5f0dc!important
+}
+.hero.hero-korean.solsol-home-hero .hero-buttons .button.light{
+  background:#fffdf1!important;color:#294d3d!important;border-color:#fffdf1!important
+}
+.hero-couple-portraits{
+  display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:0;
+  height:460px;max-width:590px;margin:0 auto 0;
+  overflow:hidden;border:8px solid rgba(255,255,255,.45);
+  border-radius:150px 150px 12px 12px;
+  background:linear-gradient(180deg,#dce8d8,#f4f0df);
+  box-shadow:0 20px 50px rgba(20,48,35,.22);
+}
+.hero-couple-portraits img{
+  width:100%;height:100%;min-width:0;object-fit:cover;object-position:center top;
+  mix-blend-mode:multiply;
+}
+.hero-couple-portraits img:first-child{object-position:center top}
+.hero-couple-portraits img+img{border-left:2px solid rgba(255,255,255,.65)}
+.home-trust-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:800px){
+ .hero.hero-korean.solsol-home-hero{background:linear-gradient(145deg,#355f50,#78937a)!important}
+ .hero.hero-korean.solsol-home-hero .container{width:calc(100% - 32px)!important}
+ .hero.hero-korean.solsol-home-hero .hero-grid{
+  grid-template-columns:1fr!important;gap:22px!important;min-height:0!important;padding:38px 0 30px!important
+ }
+ .hero.hero-korean.solsol-home-hero .hero-copy{padding:0!important}
+ .hero.hero-korean.solsol-home-hero h1{font-size:clamp(36px,9vw,49px)!important}
+ .hero-couple-portraits{height:310px;width:min(100%,480px);border-radius:100px 100px 10px 10px}
+ .hero-couple-portraits img{object-fit:contain;object-position:center bottom}
+ .home-trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:480px){
+ .hero.hero-korean.solsol-home-hero .hero-buttons{display:grid!important;grid-template-columns:1fr 1fr!important}
+ .hero-couple-portraits{height:260px;border-width:5px}
+ .home-trust-grid{gap:14px}
+}
