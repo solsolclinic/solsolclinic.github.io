@@ -1,4 +1,4 @@
-/* Adds a consistent, patient-centred next-step plan to clinic information pages. */
+/* Keep the clinic-specific note and direct contact links on detail pages. */
 (function(){
  const path=(location.pathname.split("/").pop()||"index.html").toLowerCase();
  const copy={
@@ -18,7 +18,7 @@
  const section=document.createElement("section");
  section.className="sb-next";
  section.setAttribute("aria-labelledby","sb-next-title");
- section.innerHTML='<div class="sb-next-inner"><p class="sb-eyebrow">SOLSOL CLINIC · NEXT STEP</p><h2 id="sb-next-title"></h2><p class="sb-lead"></p><div class="sb-steps"><div class="sb-step"><b>STEP 01</b><strong>현재 상태 정리</strong><span>언제부터, 어떤 상황에서 불편한지 살펴봅니다.</span></div><div class="sb-step"><b>STEP 02</b><strong>진료와 상담</strong><span>증상과 건강 상태를 확인하고 필요한 평가를 진행합니다.</span></div><div class="sb-step"><b>STEP 03</b><strong>관리 방향 안내</strong><span>상태에 따라 가능한 진료와 생활관리 방향을 설명합니다.</span></div></div><div class="sb-actions"><a href="https://booking.naver.com/booking/13/bizes/250311" target="_blank" rel="noopener">네이버 예약 확인하기</a><a class="secondary" href="tel:0415343100">전화로 문의하기 041-534-3100</a><a class="secondary" href="clinic-guide.html">처음 방문 안내</a></div><p class="sb-disclaimer">진료 방법과 처방은 개인의 증상과 건강 상태에 따라 달라집니다. 갑작스럽거나 심한 증상은 필요한 의학적 평가를 먼저 받으시기 바랍니다.</p></div>';
+ section.innerHTML='<div class="sb-next-inner"><h2 id="sb-next-title"></h2><p class="sb-lead"></p><div class="sb-actions"><a href="https://booking.naver.com/booking/13/bizes/250311" target="_blank" rel="noopener">네이버 예약 확인하기</a><a class="secondary" href="tel:0415343100">전화로 문의하기 041-534-3100</a><a class="secondary" href="https://pf.kakao.com/_xjTGtj" target="_blank" rel="noopener">카카오톡 문의</a><a class="secondary" href="clinic-guide.html">처음 방문 안내</a></div><p class="sb-disclaimer">진료 방법과 처방은 개인의 증상과 건강 상태에 따라 달라집니다. 갑작스럽거나 심한 증상은 필요한 의학적 평가를 먼저 받으시기 바랍니다.</p></div>';
  section.querySelector("h2").textContent=data[0];
  section.querySelector(".sb-lead").textContent=data[1];
  const footer=document.querySelector("footer");

@@ -25,8 +25,6 @@
 <link rel="icon"
       href="logo.jpg"
       type="image/jpeg">
-<link rel="stylesheet" href="storybrand.css">
-<link rel="stylesheet" href="botanical-redesign.css?v=20261219-5">
 
 <meta name="google-site-verification"
       content="RReSG-kzHWym8EcIkMieVUCDnjPiA39rvatiNnC0_8g">
@@ -172,1724 +170,180 @@
   ]
 }
 </script>
-
-
-<style>
-
-:root {
-    --green-deep: #527e5e;
-    --green-main: #6ca67b;
-    --green-soft: #eef6f0;
-    --green-pale: #f7faf7;
-    --cream: #fbfaf6;
-    --white: #ffffff;
-    --text: #303530;
-    --sub: #687169;
-    --line: #e1e9e3;
-    --shadow: 0 14px 38px rgba(55,85,62,.07);
-}
-
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    margin: 0;
-    font-family:
-        -apple-system,
-        BlinkMacSystemFont,
-        "Noto Sans KR",
-        "Malgun Gothic",
-        sans-serif;
-    color: var(--text);
-    background: var(--cream);
-    line-height: 1.75;
-    word-break: keep-all;
-}
-
-body.lightbox-open,
-body.video-open {
-    overflow: hidden;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-img {
-    max-width: 100%;
-    display: block;
-}
-
-button {
-    font: inherit;
-}
-
-.container {
-    width: min(1120px, calc(100% - 40px));
-    margin: 0 auto;
-}
-
-
-/* HEADER */
-
-header {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: rgba(255,255,255,.97);
-    border-bottom: 1px solid var(--line);
-    backdrop-filter: blur(10px);
-}
-
-.nav {
-    min-height: 74px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-    position: relative;
-}
-
-.brand img {
-    width: 140px;
-    height: auto;
-}
-
-.nav-menu {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-    font-size: 14px;
-    font-weight: 700;
-}
-
-.nav-menu a {
-    transition: .2s;
-}
-
-.nav-menu a:hover {
-    color: var(--green-deep);
-}
-
-
-/* MOBILE MENU */
-
-.mobile-menu-button {
-    display: none;
-    width: 44px;
-    height: 44px;
-    padding: 0;
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    background: white;
-    cursor: pointer;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    gap: 5px;
-}
-
-.mobile-menu-button span {
-    width: 20px;
-    height: 2px;
-    background: var(--text);
-    border-radius: 2px;
-}
-
-.mobile-menu {
-    display: none;
-    position: absolute;
-    top: calc(100% + 1px);
-    left: 0;
-    right: 0;
-    background: white;
-    padding: 8px 20px 15px;
-    border-bottom: 1px solid var(--line);
-    box-shadow: 0 14px 30px rgba(45,70,50,.09);
-}
-
-.mobile-menu.open {
-    display: block;
-}
-
-.mobile-menu a {
-    display: block;
-    padding: 13px 8px;
-    border-bottom: 1px solid var(--line);
-    font-size: 15px;
-    font-weight: 700;
-}
-
-.mobile-menu a:last-child {
-    border-bottom: 0;
-}
-
-
-/* BUTTON */
-
-.button {
-    min-height: 48px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0 21px;
-    border-radius: 999px;
-    background: var(--green-deep);
-    color: white;
-    border: 1px solid var(--green-deep);
-    font-size: 14px;
-    font-weight: 700;
-    transition: .2s;
-}
-
-.button.light {
-    background: white;
-    color: var(--text);
-    border: 1px solid var(--line);
-}
-
-.button.soft {
-    background: var(--green-soft);
-    color: var(--green-deep);
-    border: 1px solid #d8e7db;
-}
-
-.button:hover {
-    transform: translateY(-2px);
-    opacity: .9;
-}
-
-
-/* HERO */
-
-.hero {
-    padding: 48px 0 65px;
-    background:
-        linear-gradient(
-            135deg,
-            #f8fcf9 0%,
-            #eff7f1 100%
-        );
-}
-
-.hero-grid {
-    display: grid;
-    grid-template-columns: .95fr 1.05fr;
-    min-height: 545px;
-    background: white;
-    border: 1px solid #e5ece7;
-    border-radius: 28px;
-    overflow: hidden;
-    box-shadow: var(--shadow);
-}
-
-.hero-copy {
-    padding: 52px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-.hero-kicker {
-    color: var(--green-deep);
-    font-size: 14px;
-    font-weight: 800;
-    margin-bottom: 11px;
-}
-
-.couple-label {
-    display: inline-flex;
-    align-items: center;
-    width: fit-content;
-    margin-bottom: 20px;
-    padding: 7px 13px;
-    border-radius: 999px;
-    background: var(--green-soft);
-    color: var(--green-deep);
-    font-size: 13px;
-    font-weight: 800;
-}
-
-.hero h1 {
-    margin: 0 0 21px;
-    font-size: clamp(38px,5vw,57px);
-    line-height: 1.28;
-    letter-spacing: -3px;
-}
-
-.hero-expertise {
-    margin: 0 0 14px;
-    color: var(--green-deep);
-    font-size: 17px;
-    font-weight: 750;
-    line-height: 1.7;
-}
-
-.hero-local {
-    margin: 0 0 11px;
-    color: #4f5d53;
-    font-size: 14px;
-    font-weight: 700;
-    line-height: 1.75;
-}
-
-.hero-description {
-    margin: 0;
-    color: var(--sub);
-    font-size: 15px;
-    line-height: 1.85;
-}
-
-.hero-buttons {
-    display: flex;
-    gap: 9px;
-    flex-wrap: wrap;
-    margin-top: 29px;
-}
-
-.hero-image {
-    min-height: 545px;
-    overflow: hidden;
-}
-
-.hero-image img {
-    width: 100%;
-    height: 100%;
-    min-height: 545px;
-    object-fit: cover;
-    object-position: center;
-}
-
-
-/* COMMON */
-
-section {
-    padding: 80px 0;
-    scroll-margin-top: 85px;
-}
-
-.section-head {
-    margin-bottom: 34px;
-}
-
-.section-kicker {
-    color: var(--green-deep);
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: .08em;
-    margin-bottom: 6px;
-}
-
-.section-head h2 {
-    margin: 0 0 9px;
-    font-size: clamp(29px,4vw,39px);
-    line-height: 1.35;
-    letter-spacing: -2px;
-}
-
-.section-head p {
-    margin: 0;
-    color: var(--sub);
-}
-
-
-/* PHILOSOPHY */
-
-.philosophy {
-    background: white;
-}
-
-.philosophy-card {
-    display: grid;
-    grid-template-columns: .78fr 1.22fr;
-    gap: 45px;
-    align-items: center;
-    padding: 48px;
-    background:
-        linear-gradient(
-            135deg,
-            #f7faf7,
-            #edf5ef
-        );
-    border: 1px solid #deeadf;
-    border-radius: 25px;
-}
-
-.philosophy-title h2 {
-    margin: 8px 0 17px;
-    font-size: clamp(30px,4vw,42px);
-    line-height: 1.43;
-    letter-spacing: -2px;
-}
-
-.story-title {
-    margin: 0 0 12px;
-    color: var(--green-deep);
-    font-size: 17px;
-    font-weight: 800;
-}
-
-.philosophy-text p {
-    margin: 0 0 14px;
-    color: #525b54;
-    font-size: 15px;
-}
-
-.philosophy-sign {
-    margin-top: 23px !important;
-    color: var(--text) !important;
-    font-weight: 700;
-}
-
-.philosophy-more {
-    margin-top: 21px;
-}
-
-
-/* DOCTORS */
-
-.doctors {
-    background: var(--cream);
-}
-
-.doctor-intro {
-    margin-bottom: 27px;
-    padding: 22px 26px;
-    border-radius: 17px;
-    background: var(--green-soft);
-    color: #536057;
-    border: 1px solid #dce8df;
-}
-
-.doctor-intro strong {
-    color: var(--green-deep);
-}
-
-.doctor-grid {
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
-    gap: 22px;
-}
-
-.doctor-card {
-    background: white;
-    border: 1px solid var(--line);
-    border-radius: 22px;
-    overflow: hidden;
-    box-shadow: 0 7px 22px rgba(70,80,72,.03);
-}
-
-.doctor-photo {
-    width: 100%;
-    height: 400px;
-    object-fit: cover;
-    object-position: top center;
-    background: #eee;
-}
-
-.doctor-body {
-    padding: 29px;
-}
-
-.doctor-body h3 {
-    margin: 0;
-    font-size: 26px;
-    letter-spacing: -1px;
-}
-
-.doctor-badges {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 7px;
-    margin: 11px 0 18px;
-}
-
-.badge {
-    display: inline-flex;
-    align-items: center;
-    padding: 6px 11px;
-    border-radius: 999px;
-    background: var(--green-soft);
-    border: 1px solid #d4e5d8;
-    color: var(--green-deep);
-    font-size: 13px;
-    font-weight: 800;
-}
-
-.doctor-summary {
-    margin: 0 0 19px;
-    color: var(--sub);
-    font-size: 14px;
-    line-height: 1.8;
-}
-
-.doctor-card details {
-    margin-top: 9px;
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    background: #fafcf9;
-    overflow: hidden;
-}
-
-.doctor-card summary {
-    padding: 13px 15px;
-    cursor: pointer;
-    color: var(--green-deep);
-    font-weight: 700;
-    font-size: 14px;
-    list-style: none;
-}
-
-.doctor-card summary::-webkit-details-marker {
-    display: none;
-}
-
-.doctor-card summary::after {
-    content: "＋";
-    float: right;
-}
-
-.doctor-card details[open] summary::after {
-    content: "－";
-}
-
-.doctor-card details ul {
-    margin: 0;
-    padding: 0 34px 18px;
-    color: #535a55;
-    font-size: 13.5px;
-}
-
-.doctor-card details li {
-    margin: 5px 0;
-}
-
-
-/* =========================================
-   BROADCAST
-========================================= */
-
-.broadcast {
-    background: white;
-}
-
-.broadcast-slider-wrap {
-    position: relative;
-    margin-top: 31px;
-}
-
-.broadcast-slider {
-    display: flex;
-    gap: 18px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
-    scrollbar-width: none;
-    padding: 3px 2px 15px;
-}
-
-.broadcast-slider::-webkit-scrollbar {
-    display: none;
-}
-
-.broadcast-card {
-    flex: 0 0 calc((100% - 36px) / 3);
-    min-width: 0;
-    scroll-snap-align: start;
-    background: var(--green-pale);
-    border: 1px solid var(--line);
-    border-radius: 20px;
-    overflow: hidden;
-}
-
-.broadcast-thumb-button {
-    position: relative;
-    width: 100%;
-    padding: 0;
-    border: 0;
-    background: #e9eee9;
-    cursor: pointer;
-}
-
-.broadcast-thumb {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-}
-
-.broadcast-play {
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%,-50%);
-    width: 54px;
-    height: 54px;
-    border-radius: 50%;
-    background: rgba(255,255,255,.94);
-    color: var(--green-deep);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding-left: 3px;
-    font-size: 22px;
-    box-shadow: 0 7px 25px rgba(0,0,0,.16);
-}
-
-.broadcast-body {
-    padding: 19px;
-}
-
-.broadcast-label {
-    color: var(--green-deep);
-    font-size: 12px;
-    font-weight: 800;
-    margin-bottom: 3px;
-}
-
-.broadcast-body h3 {
-    margin: 0 0 6px;
-    font-size: 19px;
-}
-
-.broadcast-doctor {
-    margin: 0 0 13px;
-    color: var(--sub);
-    font-size: 13px;
-}
-
-.broadcast-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-}
-
-.broadcast-video-button {
-    min-height: 38px;
-    padding: 0 13px;
-    border-radius: 999px;
-    background: var(--green-soft);
-    color: var(--green-deep);
-    border: 1px solid #d6e4d9;
-    cursor: pointer;
-    font-size: 12.5px;
-    font-weight: 800;
-}
-
-.broadcast-more {
-    margin-top: 24px;
-    text-align: center;
-}
-
-.broadcast-slider-button {
-    position: absolute;
-    top: 90px;
-    z-index: 20;
-    width: 48px;
-    height: 48px;
-    border: 1px solid #dce6de;
-    border-radius: 50%;
-    background: rgba(255,255,255,.97);
-    color: var(--green-deep);
-    font-size: 30px;
-    cursor: pointer;
-    box-shadow: 0 7px 20px rgba(55,85,62,.12);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.broadcast-prev {
-    left: -24px;
-}
-
-.broadcast-next {
-    right: -24px;
-}
-
-
-/* TREATMENTS */
-
-.treatments {
-    background: var(--green-soft);
-}
-
-.treatment-grid {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 14px;
-}
-
-.treatment-link {
-    display: block;
-    height: 100%;
-}
-
-.treatment-card {
-    height: 100%;
-    padding: 26px;
-    background: rgba(255,255,255,.96);
-    border: 1px solid #dce7de;
-    border-radius: 18px;
-    min-height: 190px;
-    transition: .2s;
-}
-
-.treatment-link:hover .treatment-card {
-    transform: translateY(-3px);
-    box-shadow: var(--shadow);
-}
-
-.treatment-number {
-    color: var(--green-deep);
-    font-size: 13px;
-    font-weight: 800;
-}
-
-.treatment-card h3 {
-    margin: 7px 0 9px;
-    font-size: 20px;
-    letter-spacing: -.5px;
-}
-
-.treatment-card p {
-    margin: 0;
-    color: var(--sub);
-    font-size: 14px;
-}
-
-.more-link {
-    margin-top: 15px;
-    color: var(--green-deep);
-    font-size: 13px;
-    font-weight: 800;
-}
-
-
-/* PHOTO SLIDER */
-
-.clinic-gallery {
-    background: white;
-}
-
-.gallery-intro {
-    max-width: 760px;
-}
-
-.gallery-slider-wrap {
-    position: relative;
-    margin-top: 31px;
-}
-
-.gallery-slider {
-    display: flex;
-    gap: 18px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
-    scrollbar-width: none;
-    padding: 3px 2px 15px;
-}
-
-.gallery-slider::-webkit-scrollbar {
-    display: none;
-}
-
-.slide-card {
-    flex: 0 0 calc((100% - 36px) / 3);
-    min-width: 0;
-    scroll-snap-align: start;
-    background: var(--green-pale);
-    border: 1px solid var(--line);
-    border-radius: 20px;
-    overflow: hidden;
-    cursor: zoom-in;
-    transition: transform .2s, box-shadow .2s;
-}
-
-.slide-card:hover {
-    transform: translateY(-3px);
-    box-shadow: var(--shadow);
-}
-
-.slide-image {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
-    background: #f1f3f1;
-}
-
-.slide-caption {
-    padding: 17px 18px 19px;
-}
-
-.slide-caption strong {
-    display: block;
-    margin-bottom: 4px;
-    font-size: 16px;
-}
-
-.slide-caption span {
-    display: block;
-    color: var(--sub);
-    font-size: 13px;
-    line-height: 1.65;
-}
-
-.gallery-hint {
-    margin-top: 7px;
-    color: #919892;
-    text-align: center;
-    font-size: 12px;
-}
-
-.slider-button {
-    position: absolute;
-    top: 104px;
-    z-index: 20;
-    width: 48px;
-    height: 48px;
-    border: 1px solid #dce6de;
-    border-radius: 50%;
-    background: rgba(255,255,255,.97);
-    color: var(--green-deep);
-    font-size: 30px;
-    line-height: 1;
-    cursor: pointer;
-    box-shadow: 0 7px 20px rgba(55,85,62,.12);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: .2s;
-}
-
-.slider-button:hover {
-    background: var(--green-deep);
-    color: white;
-}
-
-.slider-prev {
-    left: -24px;
-}
-
-.slider-next {
-    right: -24px;
-}
-
-
-/* PHOTO LIGHTBOX */
-
-.lightbox {
-    position: fixed;
-    inset: 0;
-    z-index: 5000;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    padding: 30px 82px;
-    background: rgba(20,28,22,.92);
-}
-
-.lightbox.open {
-    display: flex;
-}
-
-.lightbox-content {
-    width: min(1120px,100%);
-    height: min(88vh,850px);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-}
-
-.lightbox-image {
-    max-width: 100%;
-    max-height: calc(88vh - 105px);
-    width: auto;
-    height: auto;
-    object-fit: contain;
-    border-radius: 12px;
-    box-shadow: 0 18px 55px rgba(0,0,0,.38);
-}
-
-.lightbox-caption {
-    margin-top: 15px;
-    color: white;
-    text-align: center;
-}
-
-.lightbox-caption strong {
-    display: block;
-    margin-bottom: 2px;
-    font-size: 18px;
-}
-
-.lightbox-caption span {
-    color: rgba(255,255,255,.75);
-    font-size: 13px;
-}
-
-.lightbox-close {
-    position: fixed;
-    top: 22px;
-    right: 26px;
-    z-index: 5100;
-    width: 48px;
-    height: 48px;
-    border: 0;
-    border-radius: 50%;
-    background: rgba(255,255,255,.14);
-    color: white;
-    font-size: 29px;
-    cursor: pointer;
-}
-
-.lightbox-nav {
-    position: fixed;
-    top: 50%;
-    transform: translateY(-50%);
-    z-index: 5100;
-    width: 54px;
-    height: 54px;
-    border: 0;
-    border-radius: 50%;
-    background: rgba(255,255,255,.14);
-    color: white;
-    font-size: 35px;
-    cursor: pointer;
-}
-
-.lightbox-close:hover,
-.lightbox-nav:hover {
-    background: rgba(255,255,255,.27);
-}
-
-.lightbox-prev {
-    left: 22px;
-}
-
-.lightbox-next {
-    right: 22px;
-}
-
-
-/* VIDEO MODAL */
-
-.video-modal {
-    position: fixed;
-    inset: 0;
-    z-index: 6000;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    padding: 70px 22px 35px;
-    background: rgba(18,25,20,.93);
-}
-
-.video-modal.open {
-    display: flex;
-}
-
-.video-modal-inner {
-    width: min(960px,100%);
-}
-
-.video-frame-wrap {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    background: #000;
-    border-radius: 15px;
-    overflow: hidden;
-    box-shadow: 0 22px 65px rgba(0,0,0,.38);
-}
-
-.video-frame-wrap iframe {
-    width: 100%;
-    height: 100%;
-    border: 0;
-}
-
-.video-modal-title {
-    margin-top: 14px;
-    color: white;
-    text-align: center;
-    font-size: 17px;
-    font-weight: 700;
-}
-
-.video-close {
-    position: fixed;
-    top: 20px;
-    right: 24px;
-    width: 48px;
-    height: 48px;
-    border: 0;
-    border-radius: 50%;
-    background: rgba(255,255,255,.15);
-    color: white;
-    font-size: 30px;
-    cursor: pointer;
-}
-
-
-/* HEALTH */
-
-.health {
-    background: var(--cream);
-}
-
-.health-card {
-    max-width: 850px;
-    margin: auto;
-    padding: 43px;
-    background: white;
-    border: 1px solid var(--line);
-    border-radius: 22px;
-    text-align: center;
-}
-
-.health-card h2 {
-    margin: 0 0 10px;
-    font-size: 30px;
-    letter-spacing: -1.5px;
-}
-
-.health-card p {
-    margin: 0 0 24px;
-    color: var(--sub);
-}
-
-.health-buttons {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 9px;
-}
-
-
-/* INFORMATION */
-
-.information {
-    background: white;
-}
-
-.info-grid {
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
-    gap: 18px;
-}
-
-.info-card {
-    padding: 31px;
-    background: var(--green-pale);
-    border: 1px solid var(--line);
-    border-radius: 21px;
-}
-
-.info-card h3 {
-    margin: 0 0 18px;
-    font-size: 21px;
-}
-
-.info-row {
-    display: flex;
-    gap: 20px;
-    padding: 12px 0;
-    border-bottom: 1px solid var(--line);
-}
-
-.info-row:last-of-type {
-    border-bottom: none;
-}
-
-.info-label {
-    width: 95px;
-    flex: 0 0 auto;
-    font-weight: 700;
-}
-
-.info-text {
-    color: var(--sub);
-}
-
-.map-area {
-    margin-top: 22px;
-    padding-top: 21px;
-    border-top: 1px solid var(--line);
-}
-
-
-/* FOOTER */
-
-footer {
-    padding: 44px 0;
-    background: #f2f6f2;
-    border-top: 1px solid var(--line);
-    color: #58615a;
-    font-size: 13px;
-}
-
-.footer-logo {
-    width: 120px;
-    margin-bottom: 16px;
-}
-
-footer p {
-    margin: 5px 0;
-}
-
-.footer-notice {
-    max-width: 760px;
-    margin-top: 22px;
-    color: #8a928c;
-    font-size: 12px;
-}
-
-
-/* MOBILE */
-
-@media (max-width:800px) {
-
-    .container {
-        width: min(calc(100% - 28px),1120px);
-    }
-
-    .nav {
-        min-height: 66px;
-    }
-
-    .brand img {
-        width: 108px;
-    }
-
-    .nav-menu {
-        display: none;
-    }
-
-    .mobile-menu-button {
-        display: flex;
-    }
-
-    .hero {
-        padding: 24px 0 48px;
-    }
-
-    .hero-grid {
-        grid-template-columns: 1fr;
-        min-height: 0;
-        border-radius: 21px;
-    }
-
-    .hero-copy {
-        padding: 36px 23px;
-    }
-
-    .hero h1 {
-        font-size: 36px;
-        letter-spacing: -2px;
-    }
-
-    .couple-label {
-        font-size: 12px;
-    }
-
-    .hero-expertise {
-        font-size: 15px;
-    }
-
-    .hero-local {
-        font-size: 13.5px;
-    }
-
-    .hero-description {
-        font-size: 14px;
-    }
-
-    .hero-buttons {
-        display: grid;
-        grid-template-columns: 1fr;
-        width: 100%;
-        margin-top: 25px;
-    }
-
-    .hero-buttons .button {
-        width: 100%;
-    }
-
-    .hero-image,
-    .hero-image img {
-        height: 260px;
-        min-height: 260px;
-    }
-
-    section {
-        padding: 58px 0;
-        scroll-margin-top: 72px;
-    }
-
-    .section-head {
-        margin-bottom: 27px;
-    }
-
-    .philosophy-card {
-        grid-template-columns: 1fr;
-        gap: 24px;
-        padding: 31px 23px;
-    }
-
-    .philosophy-text p {
-        font-size: 14px;
-    }
-
-    .doctor-grid,
-    .treatment-grid,
-    .info-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .doctor-intro {
-        padding: 19px 21px;
-        font-size: 14px;
-    }
-
-    .doctor-photo {
-        height: 310px;
-    }
-
-    .doctor-body {
-        padding: 23px;
-    }
-
-    .doctor-body h3 {
-        font-size: 23px;
-    }
-
-    .doctor-card details ul {
-        padding: 0 29px 17px;
-        font-size: 13px;
-    }
-
-    .broadcast-card {
-        flex: 0 0 82%;
-    }
-
-    .broadcast-slider-button {
-        width: 42px;
-        height: 42px;
-        top: 72px;
-        font-size: 26px;
-    }
-
-    .broadcast-prev {
-        left: -8px;
-    }
-
-    .broadcast-next {
-        right: -8px;
-    }
-
-    .treatment-card {
-        min-height: auto;
-        padding: 23px;
-    }
-
-    .slide-card {
-        flex: 0 0 82%;
-    }
-
-    .slide-image {
-        height: 230px;
-    }
-
-    .slider-button {
-        width: 42px;
-        height: 42px;
-        top: 95px;
-        font-size: 26px;
-    }
-
-    .slider-prev {
-        left: -8px;
-    }
-
-    .slider-next {
-        right: -8px;
-    }
-
-    .health-card {
-        padding: 33px 22px;
-    }
-
-    .health-card h2 {
-        font-size: 27px;
-    }
-
-    .health-buttons {
-        display: grid;
-        grid-template-columns: 1fr;
-    }
-
-    .health-buttons .button {
-        width: 100%;
-    }
-
-    .info-row {
-        display: block;
-    }
-
-    .info-label {
-        width: auto;
-        margin-bottom: 3px;
-    }
-
-    .lightbox {
-        padding: 65px 14px 30px;
-    }
-
-    .lightbox-image {
-        max-height: calc(80vh - 100px);
-        border-radius: 8px;
-    }
-
-    .lightbox-close {
-        top: 13px;
-        right: 13px;
-        width: 44px;
-        height: 44px;
-    }
-
-    .lightbox-nav {
-        width: 44px;
-        height: 44px;
-        font-size: 28px;
-        background: rgba(0,0,0,.38);
-    }
-
-    .lightbox-prev {
-        left: 7px;
-    }
-
-    .lightbox-next {
-        right: 7px;
-    }
-
-    .video-modal {
-        padding: 65px 12px 30px;
-    }
-
-    .video-close {
-        top: 12px;
-        right: 12px;
-        width: 44px;
-        height: 44px;
-    }
-}
-
-/* =========================
-   BOOK LAUNCH
-========================= */
-
-.book-launch-section {
-    padding: 90px 24px;
-    background: linear-gradient(
-        135deg,
-        #f8f6ef 0%,
-        #f1f4e9 100%
-    );
-}
-
-.book-launch-inner {
-    max-width: 1180px;
-    margin: 0 auto;
-    padding: 0 20px;
-    display: grid;
-    grid-template-columns: 0.9fr 1.1fr;
-    gap: 64px;
-    align-items: center;
-}
-
-.book-launch-text {
-    max-width: 520px;
-}
-
-.book-launch-kicker {
-    margin: 0 0 18px;
-    color: #718162;
-    font-size: 15px;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-}
-
-.book-launch-text h2 {
-    margin: 0 0 24px;
-    color: #453429;
-    font-size: clamp(28px, 2.7vw, 40px);
-    line-height: 1.3;
-    letter-spacing: -0.055em;
-    font-weight: 700;
-}
-
-.book-launch-subtitle {
-    margin: 0 0 24px;
-    color: #53634c;
-    font-size: 19px;
-    line-height: 1.8;
-    letter-spacing: -0.025em;
-    font-weight: 500;
-}
-
-.book-launch-description {
-    margin: 0 0 34px;
-    color: #5f5b55;
-    font-size: 16px;
-    line-height: 1.9;
-    letter-spacing: -0.02em;
-}
-
-.book-launch-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    padding: 14px 25px;
-    border-radius: 999px;
-
-    border: none;
-    outline: none;
-
-    background: #687a58;
-    color: #ffffff;
-
-    font-size: 15px;
-    font-weight: 700;
-    text-decoration: none;
-
-    box-shadow: 0 8px 20px rgba(70, 85, 55, 0.15);
-}
-
-.book-launch-button:hover {
-    background: #536446;
-    transform: translateY(-2px);
-    box-shadow: 0 12px 24px rgba(70, 85, 55, 0.2);
-}
-
-.book-launch-image {
-    min-width: 0;
-}
-
-.book-launch-image a {
-    display: block;
-}
-
-.book-launch-image img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 22px;
-    box-shadow: 0 22px 55px rgba(75, 65, 48, 0.16);
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease;
-}
-
-.book-launch-image img:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 28px 65px rgba(75, 65, 48, 0.22);
-}
-
-@media (max-width: 820px) {
-
-    .book-launch-section {
-        padding: 64px 20px;
-    }
-
-    .book-launch-inner {
-        grid-template-columns: 1fr;
-        gap: 38px;
-    }
-
-    .book-launch-text {
-        max-width: none;
-        text-align: center;
-    }
-
-    .book-launch-description {
-        max-width: 600px;
-        margin-left: auto;
-        margin-right: auto;
-        margin-bottom: 30px;
-    }
-
-    .book-launch-image {
-        max-width: 680px;
-        margin: 0 auto;
-    }
-}
-
-@media (max-width: 480px) {
-
-    .book-launch-section {
-        padding: 52px 16px;
-    }
-
-    .book-launch-text h2 {
-        font-size: 30px;
-    }
-
-    .book-launch-subtitle {
-        font-size: 17px;
-    }
-
-    .book-launch-description {
-        font-size: 15px;
-    }
-
-    .book-launch-button {
-        width: 100%;
-        max-width: 300px;
-    }
-
-    .book-launch-image img {
-        border-radius: 16px;
-    }
-}
-      
-</style>
-
-<link rel="stylesheet" href="site-enhancements.css">
-<link rel="stylesheet" href="homepage-readability.css?v=20261219-1">
-  
+<meta name="theme-color" content="#faf9ef">
+<link rel="preload" as="font" href="home/serif-kr.woff" type="font/woff" crossorigin>
+<link rel="preload" as="image" href="home/forest.webp">
+<link rel="stylesheet" href="home/home.css?v=20261219">
+<script src="home/home.js?v=20261219" defer></script>
 </head>
-
-
 <body id="top">
 <a class="skip-link" href="#main-content">본문 바로가기</a>
-
-
-<header>
-
-<div class="container nav">
-
-<a href="#top"
-   class="brand"
-   aria-label="솔솔한의원 홈페이지 처음으로">
-
-<img src="logo.jpg"
-     alt="솔솔한의원 로고">
-
-</a>
-
-
-<nav class="nav-menu"
-     aria-label="주요 메뉴">
-
-<a href="#philosophy">
-진료철학
-</a>
-
-<a href="#doctors">
-의료진
-</a>
-
-<a href="#broadcast">
-방송 건강상식
-</a>
-
-<a href="#treatments">
-진료분야
-</a>
-
-<a href="#clinic-gallery">
-한의원 소개
-</a>
-
-<a href="columns.html">
-건강칼럼
-</a>
-<a href="health-library.html">건강정보 · 한의학 Q&amp;A</a>
-
-<a href="#information">
-진료안내
-</a>
-
-<a href="non-benefit.html">
-비급여 안내
-</a>
-
-<a href="clinic-guide.html">처음 방문 안내</a>
-</nav>
-
-
-<button class="mobile-menu-button"
-        id="mobileMenuButton"
-        type="button"
-        aria-controls="mobileMenu"
-        aria-label="메뉴 열기"
-        aria-expanded="false">
-
-<span></span>
-<span></span>
-<span></span>
-
-</button>
-
-
-<div class="mobile-menu"
-     id="mobileMenu">
-
-<a href="#philosophy">
-진료철학
-</a>
-
-<a href="#doctors">
-의료진
-</a>
-
-<a href="#broadcast">
-방송 건강상식
-</a>
-
-<a href="#treatments">
-진료분야
-</a>
-
-<a href="#clinic-gallery">
-한의원 소개
-</a>
-
-<a href="columns.html">
-건강칼럼
-</a>
-<a href="health-library.html">건강정보 · 한의학 Q&amp;A</a>
-
-<a href="#information">
-진료안내
-</a>
-
-<a href="non-benefit.html">
-비급여 안내
-</a>
-
-<a href="clinic-guide.html">처음 방문 안내</a>
-</div>
-
-</div>
-
+<svg class="icon-set" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <symbol id="i-phone" viewBox="0 0 24 24">
+   <path d="M8.4 10.5a15 15 0 0 0 5.2 5.1l2.3-2.2a1.1 1.1 0 0 1 1.5-.1l4 3a1.4 1.4 0 0 1 .3 1.9l-2 2.5c-1.2 1.5-3.6 1.1-5.8.2A23 23 0 0 1 3.1 10.1C2 7.6 1.9 5.5 3.3 4.2l2.5-1.9a1.3 1.3 0 0 1 1.9.3l3 4a1.2 1.2 0 0 1-.1 1.6Z"/>
+  </symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24">
+   <rect x="2.5" y="4.5" width="19" height="17" rx="2.2"/><path d="M7.5 2v5m9-5v5M3 9.5h18M7.3 13.7h.3m4.3 0h.3m4.3 0h.3M7.3 17.5h.3m4.3 0h.3m4.3 0h.3"/>
+  </symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24">
+   <path d="M12 22S3.5 14 3.5 9.6a8.5 8.5 0 0 1 17 0C20.5 14 12 22 12 22Z"/><circle cx="12" cy="9.6" r="3.35"/>
+  </symbol>
+  <symbol id="i-kakao" viewBox="0 0 24 24">
+   <path fill="currentColor" stroke="none" d="M12 2.6C5.92 2.6 1 6.41 1 11.1c0 3.07 2.1 5.75 5.3 7.24l-1.15 4.15c-.1.38.14.54.45.33l5.01-3.27q.68.06 1.39.06c6.08 0 11-3.81 11-8.51S18.08 2.6 12 2.6"/>
+  </symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.2"/><path d="m10.7 8 4 4-4 4"/></symbol>
+  <symbol id="i-car" viewBox="0 0 32 24">
+   <path d="M5 18H3a1.6 1.6 0 0 1-1.5-1.6v-4.6c0-1.8 1.3-3 3.1-3l3.6-4.7A3 3 0 0 1 10.6 3H21a3.3 3.3 0 0 1 2.6 1.2l4 4.9q2.9.6 2.9 3.6V17c0 .7-.5 1-1.4 1H27m-16 0h10M5 9h22"/><circle cx="8" cy="18" r="2.9"/><circle cx="24" cy="18" r="2.9"/>
+  </symbol>
+  <symbol id="i-pair" viewBox="0 0 28 24">
+   <path d="M2 21v-3a6.7 6.7 0 0 1 13.4 0v3m3.2-9.5a6.6 6.6 0 0 1 7.4 6.6V21"/><circle cx="8.7" cy="6.8" r="4.5"/><path d="M17 2.9a4.5 4.5 0 1 1 0 7.9"/>
+  </symbol>
+  <symbol id="i-degree" viewBox="0 0 28 24">
+   <path d="M1 9 14 2l13 7-13 7Zm5 3v6q8 5 16 0v-6M27 9v9"/>
+  </symbol>
+  <symbol id="i-stethoscope" viewBox="0 0 24 24">
+   <path d="M6 3H3v5a6 6 0 0 0 12 0V3h-3M9 14v2.5a5.5 5.5 0 0 0 11 0V13M6 2v2m6-2v2"/><circle cx="20" cy="10.5" r="2.5"/>
+  </symbol>
+  <symbol id="i-lotus" viewBox="0 0 52 44">
+   <path d="M26 39C13 30 17 14 26 3c10 12 12 28 0 36Z" fill="#eaedcc"/>
+   <path d="M19 15q-5-4-12-4-2 24 19 28 21-4 19-28-7 0-12 4"/><path d="M10 28q-5-1-9 1 11 14 25 10 14 4 25-10-5-2-9-1"/>
+  </symbol>
+  <symbol id="i-mortar" viewBox="0 0 52 44">
+   <path fill="#f1f1d6" d="M3 17h46q-1 15-13 20H16Q4 33 3 17Z"/>
+   <path d="M17 37v4h18v-4M26 17 40 3c4-4 10 2 6 6l-10 8M9 23q1 5 5 7"/>
+  </symbol>
+  <symbol id="i-sprout" viewBox="0 0 52 44">
+   <path fill="#e5edc0" d="M25 20Q6 21 6 4q20-1 19 16Zm2 7q1-17 19-15-2 18-19 15Z"/>
+   <path d="M26 35v-9q0-10-12-16m12 19 12-11M7 41h38M10 41q16-14 32 0"/>
+  </symbol>
+  <symbol id="i-hands" viewBox="0 0 52 44">
+   <path fill="#eef0d2" d="M26 8C16-5 5 11 26 22 47 11 36-5 26 8Z"/>
+   <path d="M12 41v-5L4 27V13a3 3 0 0 1 6 0v9l6 6m-5-5c-2.5-4 1-6.5 4-4l7.5 7.3q1.5 1.5 1.5 5V41M40 41v-5l8-9V13a3 3 0 0 0-6 0v9l-6 6m5-5c2.5-4-1-6.5-4-4l-7.5 7.3q-1.5 1.5-1.5 5V41"/>
+  </symbol>
+  <linearGradient id="herb" x1="0" y1="0" x2="0.75" y2="1">
+   <stop stop-color="#f5f4c6"/><stop offset=".62" stop-color="#cedf91"/><stop offset="1" stop-color="#92bb62"/>
+  </linearGradient>
+  <radialGradient id="pain"><stop stop-color="#ec8124"/><stop offset="1" stop-color="#f4bd68" stop-opacity="0"/></radialGradient>
+  <symbol id="i-calm" viewBox="0 0 84 56">
+   <path fill="url(#herb)" d="M14 8C22 20 19 29 38 25Q37 7 14 8ZM43 25Q38 11 58 4q1 22-15 21Zm5 6Q66 22 74 51 55 51 48 31Z"/>
+   <path stroke-width="1.4" d="M23 14Q38 22 45 39m-4-9 11-16m-7 25q4-14 19 2"/>
+   <path fill="#f5f0cd" d="M13 51q4-18 18-18t20 18Z"/>
+  </symbol>
+  <symbol id="i-stomach" viewBox="0 0 84 56">
+   <path fill="url(#herb)" d="M38 3h6q-1 10 7 9c19-3 22 27 4 37-13 7-21-2-27-5q-7-4-7 8h-6c-1-13 6-20 16-15 9 5 19-8 10-19q-4-5-3-15Z"/>
+   <path d="M31 41q19 15 28-6" stroke-width="2.5" opacity=".75"/>
+  </symbol>
+  <symbol id="i-neck" viewBox="0 0 84 56">
+   <path d="M13 52c1-7 2-10 10-12l9-4v-6l-5-8-1-1q-2-4 0-5v-2C26 0 52 0 51 15l1 2q0 5-3 6l-4 7v5l14 5q7 2 8 12"/>
+   <circle stroke="none" cx="51" cy="36" r="14" fill="url(#pain)"/><path stroke="#df922e" stroke-width="1.1" d="m54 30 3-6m0 8 6-4m-4 8 6-1"/>
+  </symbol>
+  <symbol id="i-crash" viewBox="0 0 84 56">
+   <path fill="#edf0cd" d="M57 23 52 11l10 6 6-13 1 14 14-3-9 11 8 9-14-2-3 9-4-9"/>
+   <path d="M11 45H4V32q0-4 4-4h5l9-10q2-2 5-2h16q3 0 5 2l9 10 6 2-7 7-2 8h-1m-32 0h22M14 28h42"/>
+   <circle fill="#e1e8c1" cx="16" cy="45" r="5"/><circle fill="#e1e8c1" cx="48" cy="45" r="5"/>
+  </symbol>
+ </defs>
+</svg>
+<header class="mast">
+ <div class="wrap navigation">
+  <a class="logo" aria-label="솔솔한의원 홈" href="#top">
+   <span class="logo-symbol"></span><span class="logo-text"></span>
+  </a>
+  <nav class="desktop-nav" aria-label="주요 메뉴">
+   <div><a href="#philosophy">솔솔한의원</a>
+    <div class="submenu"><a href="#philosophy">진료철학</a><a href="#book">두 원장의 책</a><a href="#clinic-gallery">한의원 둘러보기</a></div>
+   </div>
+   <div><a href="#doctors">의료진 소개</a></div>
+   <div><a href="#featured">주요 진료</a>
+    <div class="submenu"><a href="#featured">주요 진료</a><a href="#treatments">전체 진료분야</a></div>
+   </div>
+   <div><a href="clinic-guide.html">처음 오시는 분</a>
+    <div class="submenu"><a href="clinic-guide.html">처음 방문 안내</a><a href="#information">진료시간 · 오시는 길</a><a href="non-benefit.html">비급여 안내</a></div>
+   </div>
+   <div><a href="#health">건강정보</a>
+    <div class="submenu"><a href="columns.html">건강칼럼</a><a href="health-library.html">한의학 Q&amp;A</a><a href="#broadcast">방송 건강상식</a></div>
+   </div>
+  </nav>
+  <div class="mast-actions">
+   <a class="pill solid" href="tel:0415343100" aria-label="전화 문의 041-534-3100"><svg class="ico ic-phone" aria-hidden="true"><use href="#i-phone"></use></svg> 전화 문의</a>
+   <a class="pill" href="https://booking.naver.com/booking/13/bizes/250311" target="_blank" rel="noopener"><svg class="ico ic-calendar" aria-hidden="true"><use href="#i-calendar"></use></svg> 네이버 예약</a>
+  </div>
+  <button type="button" class="menu-key" aria-label="메뉴 열기" id="mobileMenuButton" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="전체 메뉴">
+   <a href="#philosophy">진료철학</a><a href="#doctors">의료진 소개</a>
+   <a href="#treatments">전체 진료분야</a><a href="#clinic-gallery">한의원 둘러보기</a>
+   <a href="clinic-guide.html">처음 오시는 분</a><a href="#information">진료시간 · 위치</a>
+   <a href="columns.html">건강칼럼</a><a href="health-library.html">한의학 Q&amp;A</a>
+   <a href="#broadcast">방송 건강상식</a><a href="non-benefit.html">비급여 안내</a>
+   <a href="#book">두 원장의 책</a><a href="https://pf.kakao.com/_xjTGtj" target="_blank" rel="noopener">카카오톡 채널</a>
+  </nav>
+ </div>
 </header>
 
-
 <main id="main-content">
-
-
-<!-- 첫 화면 -->
-
-<section class="hero hero-korean solsol-home-hero">
-
-<div class="container">
-
-<div class="hero-grid">
-
-<div class="hero-copy">
-
-<div class="hero-kicker">
-한의학박사 · 한방신경정신과 전문의가 진료하는
-</div>
-
-<div class="couple-label">
-2019년 개원 · 동문수학한 부부한의사
-</div>
-
-<h1>
-몸과 마음을 함께 살피는<br>
-솔솔한의원
-</h1>
-
-<p class="hero-description">
-통증 치료부터 소화기 질환,<br>
-마음의 불편함과 자동차사고 후 불편까지<br>
-한의학적 관점으로 세심하게 살핍니다.
-</p>
-
-<div class="hero-buttons">
-<a class="button" href="https://booking.naver.com/booking/13/bizes/250311" target="_blank" rel="noopener">네이버 예약하기</a>
-<a class="button light" href="https://pf.kakao.com/_xjTGtj" target="_blank" rel="noopener">카카오톡 문의</a>
-<a class="button light" href="https://naver.me/52RVqgJs" target="_blank" rel="noopener">오시는 길</a>
-</div>
-
-</div>
-
-<div class="hero-couple-portraits" aria-label="솔솔한의원 이승환·정보은 부부 원장">
-  <img src="jung.jpg" alt="정보은 원장" fetchpriority="high">
-  <img src="lee.jpg" alt="이승환 대표원장" fetchpriority="high">
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="home-values" aria-label="솔솔한의원 진료 원칙">
- <div class="container home-values-grid">
-  <article><span class="value-icon">✿</span><h3>전문성 있는 진료</h3><p>한의학박사 · 한방신경정신과 전문의의<br>체계적인 진료</p></article>
-  <article><span class="value-icon">♧</span><h3>정직한 진료</h3><p>불필요한 치료는 권하지 않고<br>필요한 진료만을 함께 고민합니다.</p></article>
-  <article><span class="value-icon">♧</span><h3>충분한 상담</h3><p>증상과 생활을 함께 살피며<br>편안하게 설명드립니다.</p></article>
-  <article><span class="value-icon">♡</span><h3>편안한 진료</h3><p>몸의 불편함뿐 아니라<br>마음의 건강도 함께 살핍니다.</p></article>
- </div>
-</section>
-
-<section class="sb-featured" aria-labelledby="featured-title">
- <div class="container">
-  <p class="sb-eyebrow">WHAT WE FOCUS ON</p>
-  <h2 id="featured-title">자주 겪는 불편, 핵심 진료부터 살펴보세요</h2>
-  <p class="sb-featured-intro">증상은 서로 연결되어 나타나기도 합니다. 솔솔한의원은 현재의 불편과 건강 상태를 함께 확인하고 진료 방향을 상담합니다.</p>
-  <div class="sb-featured-grid">
-   <a href="panic-clinic.html"><span>01 · 마음과 몸</span><strong>공황·불안·불면</strong><small>반복되는 두근거림과 불안, 수면 변화를 함께 살펴봅니다.</small><b>공황장애 알아보기 →</b></a>
-   <a href="digestive-clinic.html"><span>02 · 소화기</span><strong>소화불량·복부불편</strong><small>식후 더부룩함, 조기포만감, 속쓰림과 생활 패턴을 확인합니다.</small><b>소화기 진료 알아보기 →</b></a>
-   <a href="pain-clinic.html"><span>03 · 통증</span><strong>두통·목·허리 통증</strong><small>통증의 위치와 양상, 유발 요인과 일상에 미치는 영향을 살펴봅니다.</small><b>통증 진료 알아보기 →</b></a>
-   <a href="traffic-accident.html"><span>04 · 사고 이후</span><strong>자동차사고 후 불편</strong><small>사고 경위와 현재 증상, 검사 결과와 기존 건강 상태를 확인합니다.</small><b>자동차사고 진료 알아보기 →</b></a>
+ <section class="intro" aria-labelledby="intro-heading">
+  <div class="wrap intro-layout">
+   <div class="intro-copy">
+    <p class="qualification">한의학박사 · 한방신경정신과 전문의가 진료하는</p>
+    <h1 id="intro-heading">몸과 마음을 함께 살피는<br><strong>솔솔한의원</strong><span class="seal" aria-hidden="true">솔<br>솔</span></h1>
+    <p class="intro-text">통증과 소화기 질환부터 <br>불안과 수면의 어려움까지<br>두 한의사가 세심하게 살핍니다.</p>
+    <div class="intro-actions">
+     <a class="pill solid" href="https://booking.naver.com/booking/13/bizes/250311" target="_blank" rel="noopener"><svg class="ico ic-calendar" aria-hidden="true"><use href="#i-calendar"></use></svg> 네이버 예약하기 <svg class="ico ic-next" aria-hidden="true"><use href="#i-next"></use></svg></a>
+     <a class="pill yellow" href="https://pf.kakao.com/_xjTGtj" target="_blank" rel="noopener"><svg class="ico ic-kakao" aria-hidden="true"><use href="#i-kakao"></use></svg> 카카오톡 문의</a>
+     <a class="pill" href="https://naver.me/52RVqgJs" target="_blank" rel="noopener"><svg class="ico ic-pin" aria-hidden="true"><use href="#i-pin"></use></svg> 오시는 길</a>
+    </div>
+   </div>
+   <img class="intro-photo" src="home/solsol-pair.webp" width="573" height="460" alt="나란히 선 솔솔한의원 정보은 원장과 이승환 대표원장" fetchpriority="high">
   </div>
- </div>
-</section>
+ </section>
 
-<section class="home-couple" aria-labelledby="home-couple-title">
- <div class="container home-couple-grid">
-  <div class="home-couple-photo" aria-label="솔솔한의원 부부한의사">
-   <img src="lee.jpg" alt="이승환 대표원장" loading="lazy">
-   <img src="jung.jpg" alt="정보은 원장" loading="lazy">
+ <section class="values" aria-label="솔솔한의원의 진료 원칙">
+  <div class="wrap value-grid">
+   <article><svg class="ico ic-lotus" aria-hidden="true"><use href="#i-lotus"></use></svg><h2>전문성 있는 진료</h2><p>이승환 대표원장은<br>한방신경정신과 전문의입니다.</p></article>
+   <article><svg class="ico ic-mortar" aria-hidden="true"><use href="#i-mortar"></use></svg><h2>정직한 진료</h2><p>어떤 치료가 왜 필요한지<br>알기 쉽게 설명드립니다.</p></article>
+   <article><svg class="ico ic-sprout" aria-hidden="true"><use href="#i-sprout"></use></svg><h2>충분한 상담</h2><p>증상이 시작된 때부터<br>일상의 변화까지 듣습니다.</p></article>
+   <article><svg class="ico ic-hands" aria-hidden="true"><use href="#i-hands"></use></svg><h2>편안한 진료</h2><p>몸의 불편함과 함께<br>마음의 어려움도 살핍니다.</p></article>
   </div>
-  <div class="home-couple-copy">
-   <p class="section-kicker">동문에서 부부한의사로</p>
-   <h2 id="home-couple-title">함께 공부하고,<br>함께 진료하는 부부한의사</h2>
-   <p>한의학전문대학원에서 만나 함께 공부하고, 같은 길을 걸어온 두 원장이 솔솔한의원에서 환자 한 분 한 분의 이야기를 듣고 진료합니다.</p>
-   <a class="button soft" href="#doctors">의료진 소개 보기</a>
+ </section>
+
+ <div class="garden">
+  <section class="wrap features" id="featured" aria-labelledby="featured-title">
+   <p class="eyebrow">솔솔한의원의 주요 진료</p>
+   <h2 id="featured-title">이런 불편함이 있으신가요?</h2>
+   <div class="feature-grid">
+    <a href="panic-clinic.html"><svg class="ico ic-calm" aria-hidden="true"><use href="#i-calm"></use></svg><h3>공황장애 · 불안 · 불면</h3><p>두근거림과 불안,<br>잠들기 어려운 밤</p><svg class="ico ic-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+    <a href="digestive-clinic.html"><svg class="ico ic-stomach" aria-hidden="true"><use href="#i-stomach"></use></svg><h3>소화불량</h3><p>식후 더부룩함과 속쓰림,<br>자주 체하는 증상</p><svg class="ico ic-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+    <a href="pain-clinic.html"><svg class="ico ic-neck" aria-hidden="true"><use href="#i-neck"></use></svg><h3>두통 · 통증</h3><p>반복되는 두통과<br>목·어깨·허리의 통증</p><svg class="ico ic-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+    <a href="traffic-accident.html"><svg class="ico ic-crash" aria-hidden="true"><use href="#i-crash"></use></svg><h3>자동차사고 후유증</h3><p>사고 뒤에 생긴 통증과<br>두통, 어지럼증</p><svg class="ico ic-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+   </div>
+  </section>
+
+  <section class="wrap couple" aria-labelledby="home-couple-title">
+   <img src="home/solsol-pair.webp" width="573" height="460" alt="" loading="lazy">
+   <div class="couple-copy">
+    <p>동문수학한 두 한의사</p>
+    <h2 id="home-couple-title"><a href="#doctors">함께 공부하고,<br>함께 진료하는 부부한의원 <svg class="ico ic-next" aria-hidden="true"><use href="#i-next"></use></svg></a></h2>
+    <ul class="facts">
+     <li><svg class="ico ic-calendar" aria-hidden="true"><use href="#i-calendar"></use></svg> 2019년 개원</li><li><svg class="ico ic-pair" aria-hidden="true"><use href="#i-pair"></use></svg> 부부 한의사</li>
+     <li><svg class="ico ic-degree" aria-hidden="true"><use href="#i-degree"></use></svg> 한의학박사</li><li><svg class="ico ic-stethoscope" aria-hidden="true"><use href="#i-stethoscope"></use></svg> 한방신경정신과 전문의</li>
+    </ul>
+   </div>
+  </section>
+ </div>
+ <section class="contacts" aria-label="진료시간 및 연락처">
+  <div class="wrap contact-grid">
+   <div><svg class="ico ic-calendar" aria-hidden="true"><use href="#i-calendar"></use></svg><div><h2>진료시간</h2>
+    <p>평일 09:00 – 19:30<br>점심 13:00 – 14:00<br>토요일 09:00 – 13:00<br>일요일 · 공휴일 휴진</p></div>
+   </div>
+   <div><svg class="ico ic-phone" aria-hidden="true"><use href="#i-phone"></use></svg><div><h2>전화 문의</h2><p><a href="tel:0415343100">041-534-3100</a></p>
+    <a class="channel" href="https://pf.kakao.com/_xjTGtj" target="_blank" rel="noopener"><svg class="ico ic-kakao" aria-hidden="true"><use href="#i-kakao"></use></svg> 카카오톡 채널 <svg class="ico ic-next" aria-hidden="true"><use href="#i-next"></use></svg></a></div>
+   </div>
+   <div><svg class="ico ic-pin" aria-hidden="true"><use href="#i-pin"></use></svg><div><h2>오시는 길</h2><p><a href="https://naver.me/52RVqgJs" target="_blank" rel="noopener">충남 아산시 배방읍<br>모산로 91, 1층</a></p></div></div>
+   <div><svg class="ico ic-car" aria-hidden="true"><use href="#i-car"></use></svg><div><h2>주차 안내</h2><p>한의원 건물 내 주차 가능</p></div></div>
   </div>
- </div>
-</section>
-
-<section class="home-trust-strip" aria-label="솔솔한의원 기본 안내">
- <div class="container home-trust-grid">
-  <div><strong>2019년 개원</strong><span>아산 배방에서 진료</span></div>
-  <div><strong>부부한의사</strong><span>함께 공부하고 함께 진료합니다</span></div>
-  <div><strong>한의학박사</strong><span>이승환 대표원장</span></div>
-  <div><strong>한방신경정신과 전문의</strong><span>이승환 대표원장</span></div>
- </div>
-</section>
-<section class="home-contact-strip" aria-label="진료시간 및 연락처">
- <div class="container home-contact-grid">
-  <div><b>진료시간</b><span>평일 09:00–19:30<br>점심 13:00–14:00 · 토 09:00–13:00</span></div>
-  <div><b>전화 · 카카오톡 문의</b><span><a href="tel:0415343100">041-534-3100</a><br><a href="https://pf.kakao.com/_xjTGtj" target="_blank" rel="noopener">카카오톡 채널 상담하기 →</a></span></div>
-  <div><b>오시는 길</b><span>충남 아산시 배방읍 모산로 91, 1층</span></div>
-  <div><b>주차안내</b><span>한의원 건물 내 주차 가능</span></div>
- </div>
-</section>
-
+ </section>
 <!-- 진료철학 -->
 
 <section id="philosophy"
@@ -1928,7 +382,7 @@ OUR STORY
 <div class="philosophy-text">
 
 <div class="story-title">
-동문수학했던 두 한의사가 함께 시작했습니다.
+한의학전문대학원 동기에서 부부한의사로
 </div>
 
 <p>
@@ -1987,7 +441,7 @@ OUR STORY
     <div class="book-launch-text">
 
       <p class="book-launch-kicker">
-        솔솔한의원 두 원장의 책이 나왔습니다
+        이승환 · 정보은 원장의 책
       </p>
 
       <h2>
@@ -2041,8 +495,6 @@ OUR STORY
 
 <!-- 의료진 -->
 
-<!-- 의료진 -->
-
 <section id="doctors"
          class="doctors">
 
@@ -2059,8 +511,7 @@ DOCTORS
 </h2>
 
 <p>
-두 원장의 주요 자격을 먼저 확인하시고,
-자세한 약력과 논문은 필요할 때 펼쳐보실 수 있습니다.
+각 원장의 약력과 학회 활동, 논문 및 저서를 확인하실 수 있습니다.
 </p>
 
 </div>
@@ -2759,12 +1210,10 @@ CLINIC
 </div>
 
 <h2>
-주요 진료분야
+전체 진료분야
 </h2>
 
-<p>
-각 진료분야의 상세 내용을 확인하실 수 있습니다.
-</p>
+
 
 </div>
 
@@ -3247,6 +1696,7 @@ INFORMATION
    href="tel:0415343100">
 전화하기
 </a>
+<a class="button yellow" href="https://pf.kakao.com/_xjTGtj" target="_blank" rel="noopener"><svg class="ico ic-kakao" aria-hidden="true"><use href="#i-kakao"></use></svg> 카카오톡 문의</a>
 </div>
 
 </div>
@@ -3327,7 +1777,7 @@ INFORMATION
 
 <div class="lightbox-content">
 
-<img src=""
+<img 
      alt=""
      class="lightbox-image"
      id="lightboxImage">
@@ -3371,8 +1821,8 @@ INFORMATION
 
 <div class="video-frame-wrap">
 
-<iframe id="videoFrame"
-        src=""
+<iframe id="videoFrame" referrerpolicy="strict-origin-when-cross-origin"
+        
         title="방송 건강상식 영상"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         allowfullscreen>
@@ -3430,7 +1880,7 @@ INFORMATION
 </p>
 
 <p>
-<a href="non-benefit.html" style="color:var(--green-deep);font-weight:700;">비급여 진료비용 안내</a>
+<a href="non-benefit.html" class="footer-prices">비급여 진료비용 안내</a>
 </p>
 
 <div class="footer-notice">
@@ -3452,720 +1902,11 @@ INFORMATION
 </footer>
 
 
-<script>
-
-/* MOBILE MENU */
-
-const menuButton =
-    document.getElementById("mobileMenuButton");
-
-const mobileMenu =
-    document.getElementById("mobileMenu");
-
-menuButton.addEventListener(
-    "click",
-    function () {
-
-        const isOpen =
-            mobileMenu.classList.toggle("open");
-
-        menuButton.setAttribute(
-            "aria-expanded",
-            isOpen ? "true" : "false"
-        );
-
-        menuButton.setAttribute(
-            "aria-label",
-            isOpen ? "메뉴 닫기" : "메뉴 열기"
-        );
-
-    }
-);
-
-mobileMenu
-    .querySelectorAll("a")
-    .forEach(
-        function(link) {
-
-            link.addEventListener(
-                "click",
-                function() {
-
-                    mobileMenu
-                        .classList
-                        .remove("open");
-
-                    menuButton.setAttribute(
-                        "aria-expanded",
-                        "false"
-                    );
-
-                    menuButton.setAttribute(
-                        "aria-label",
-                        "메뉴 열기"
-                    );
-
-                }
-            );
-
-        }
-    );
-
-document.addEventListener(
-    "click",
-    function(event) {
-
-        if (
-            !mobileMenu.contains(event.target)
-            &&
-            !menuButton.contains(event.target)
-        ) {
-
-            mobileMenu
-                .classList
-                .remove("open");
-
-            menuButton.setAttribute(
-                "aria-expanded",
-                "false"
-            );
-
-            menuButton.setAttribute(
-                "aria-label",
-                "메뉴 열기"
-            );
-
-        }
-
-    }
-);
-
-
-/* BROADCAST SLIDER */
-
-const broadcastSlider =
-    document.getElementById("broadcastSlider");
-
-const broadcastPrev =
-    document.getElementById("broadcastPrev");
-
-const broadcastNext =
-    document.getElementById("broadcastNext");
-
-function getBroadcastDistance() {
-
-    const firstCard =
-        broadcastSlider.querySelector(
-            ".broadcast-card"
-        );
-
-    if (!firstCard) {
-        return 300;
-    }
-
-    const style =
-        window.getComputedStyle(
-            broadcastSlider
-        );
-
-    const gap =
-        parseFloat(style.gap)
-        || 18;
-
-    return (
-        firstCard
-            .getBoundingClientRect()
-            .width
-        +
-        gap
-    );
-
-}
-
-function getBroadcastMaxScroll() {
-
-    return (
-        broadcastSlider.scrollWidth
-        -
-        broadcastSlider.clientWidth
-    );
-
-}
-
-broadcastNext.addEventListener(
-    "click",
-    function() {
-
-        const maxScroll =
-            getBroadcastMaxScroll();
-
-        const nearEnd =
-            broadcastSlider.scrollLeft
-            >=
-            maxScroll - 10;
-
-        if (nearEnd) {
-
-            broadcastSlider.scrollTo({
-                left: 0,
-                behavior: "smooth"
-            });
-
-        } else {
-
-            broadcastSlider.scrollBy({
-                left: getBroadcastDistance(),
-                behavior: "smooth"
-            });
-
-        }
-
-    }
-);
-
-broadcastPrev.addEventListener(
-    "click",
-    function() {
-
-        const maxScroll =
-            getBroadcastMaxScroll();
-
-        const nearStart =
-            broadcastSlider.scrollLeft
-            <=
-            10;
-
-        if (nearStart) {
-
-            broadcastSlider.scrollTo({
-                left: maxScroll,
-                behavior: "smooth"
-            });
-
-        } else {
-
-            broadcastSlider.scrollBy({
-                left: -getBroadcastDistance(),
-                behavior: "smooth"
-            });
-
-        }
-
-    }
-);
-
-
-/* VIDEO MODAL */
-
-const videoModal =
-    document.getElementById("videoModal");
-
-const videoFrame =
-    document.getElementById("videoFrame");
-
-const videoModalTitle =
-    document.getElementById("videoModalTitle");
-
-const videoClose =
-    document.getElementById("videoClose");
-
-function openVideo(videoId, videoTitle) {
-
-    videoFrame.src =
-        "https://www.youtube.com/embed/"
-        +
-        videoId
-        +
-        "?autoplay=1&rel=0";
-
-    videoModalTitle.textContent =
-        videoTitle;
-
-    videoModal
-        .classList
-        .add("open");
-
-    document.body
-        .classList
-        .add("video-open");
-
-}
-
-function closeVideo() {
-
-    videoModal
-        .classList
-        .remove("open");
-
-    document.body
-        .classList
-        .remove("video-open");
-
-    videoFrame.src = "";
-
-    videoModalTitle.textContent = "";
-
-}
-
-document
-    .querySelectorAll("[data-video-id]")
-    .forEach(
-        function(button) {
-
-            button.addEventListener(
-                "click",
-                function() {
-
-                    openVideo(
-                        button.dataset.videoId,
-                        button.dataset.videoTitle
-                    );
-
-                }
-            );
-
-        }
-    );
-
-videoClose.addEventListener(
-    "click",
-    closeVideo
-);
-
-videoModal.addEventListener(
-    "click",
-    function(event) {
-
-        if (
-            event.target === videoModal
-        ) {
-
-            closeVideo();
-
-        }
-
-    }
-);
-
-
-/* PHOTO SLIDER */
-
-const gallerySlider =
-    document.getElementById("gallerySlider");
-
-const galleryPrev =
-    document.getElementById("galleryPrev");
-
-const galleryNext =
-    document.getElementById("galleryNext");
-
-function getSlideDistance() {
-
-    const firstCard =
-        gallerySlider.querySelector(".slide-card");
-
-    if (!firstCard) {
-        return 300;
-    }
-
-    const sliderStyle =
-        window.getComputedStyle(gallerySlider);
-
-    const gap =
-        parseFloat(sliderStyle.gap)
-        || 18;
-
-    return (
-        firstCard
-            .getBoundingClientRect()
-            .width
-        +
-        gap
-    );
-
-}
-
-function getMaxScroll() {
-
-    return (
-        gallerySlider.scrollWidth
-        -
-        gallerySlider.clientWidth
-    );
-
-}
-
-galleryNext.addEventListener(
-    "click",
-    function() {
-
-        const maxScroll =
-            getMaxScroll();
-
-        const nearEnd =
-            gallerySlider.scrollLeft
-            >=
-            maxScroll - 10;
-
-        if (nearEnd) {
-
-            gallerySlider.scrollTo({
-                left: 0,
-                behavior: "smooth"
-            });
-
-        } else {
-
-            gallerySlider.scrollBy({
-                left: getSlideDistance(),
-                behavior: "smooth"
-            });
-
-        }
-
-    }
-);
-
-galleryPrev.addEventListener(
-    "click",
-    function() {
-
-        const maxScroll =
-            getMaxScroll();
-
-        const nearStart =
-            gallerySlider.scrollLeft
-            <=
-            10;
-
-        if (nearStart) {
-
-            gallerySlider.scrollTo({
-                left: maxScroll,
-                behavior: "smooth"
-            });
-
-        } else {
-
-            gallerySlider.scrollBy({
-                left: -getSlideDistance(),
-                behavior: "smooth"
-            });
-
-        }
-
-    }
-);
-
-
-/* PHOTO LIGHTBOX */
-
-const galleryCards =
-    Array.from(
-        document.querySelectorAll(
-            ".slide-card"
-        )
-    );
-
-const lightbox =
-    document.getElementById("lightbox");
-
-const lightboxImage =
-    document.getElementById("lightboxImage");
-
-const lightboxTitle =
-    document.getElementById("lightboxTitle");
-
-const lightboxDescription =
-    document.getElementById("lightboxDescription");
-
-const lightboxClose =
-    document.getElementById("lightboxClose");
-
-const lightboxPrev =
-    document.getElementById("lightboxPrev");
-
-const lightboxNext =
-    document.getElementById("lightboxNext");
-
-let currentImageIndex = 0;
-
-function showLightboxImage(index) {
-
-    if (index < 0) {
-        index =
-            galleryCards.length - 1;
-    }
-
-    if (
-        index >= galleryCards.length
-    ) {
-        index = 0;
-    }
-
-    currentImageIndex = index;
-
-    const card =
-        galleryCards[currentImageIndex];
-
-    const image =
-        card.dataset.image;
-
-    const title =
-        card.dataset.title || "";
-
-    const description =
-        card.dataset.description || "";
-
-    lightboxImage.src =
-        image;
-
-    lightboxImage.alt =
-        title || "솔솔한의원 사진";
-
-    lightboxTitle.textContent =
-        title;
-
-    lightboxDescription.textContent =
-        description;
-
-}
-
-function openLightbox(index) {
-
-    showLightboxImage(index);
-
-    lightbox
-        .classList
-        .add("open");
-
-    document.body
-        .classList
-        .add("lightbox-open");
-
-}
-
-function closeLightbox() {
-
-    lightbox
-        .classList
-        .remove("open");
-
-    document.body
-        .classList
-        .remove("lightbox-open");
-
-}
-
-function previousLightboxImage() {
-
-    showLightboxImage(
-        currentImageIndex - 1
-    );
-
-}
-
-function nextLightboxImage() {
-
-    showLightboxImage(
-        currentImageIndex + 1
-    );
-
-}
-
-galleryCards.forEach(
-    function(card,index) {
-
-        card.addEventListener(
-            "click",
-            function() {
-
-                openLightbox(index);
-
-            }
-        );
-
-        card.addEventListener(
-            "keydown",
-            function(event) {
-
-                if (
-                    event.key === "Enter"
-                    ||
-                    event.key === " "
-                ) {
-
-                    event.preventDefault();
-
-                    openLightbox(index);
-
-                }
-
-            }
-        );
-
-    }
-);
-
-lightboxClose.addEventListener(
-    "click",
-    closeLightbox
-);
-
-lightboxPrev.addEventListener(
-    "click",
-    previousLightboxImage
-);
-
-lightboxNext.addEventListener(
-    "click",
-    nextLightboxImage
-);
-
-lightbox.addEventListener(
-    "click",
-    function(event) {
-
-        if (
-            event.target === lightbox
-        ) {
-
-            closeLightbox();
-
-        }
-
-    }
-);
-
-
-/* KEYBOARD */
-
-document.addEventListener(
-    "keydown",
-    function(event) {
-
-        if (
-            videoModal
-                .classList
-                .contains("open")
-        ) {
-
-            if (
-                event.key === "Escape"
-            ) {
-
-                closeVideo();
-
-            }
-
-            return;
-        }
-
-        if (
-            !lightbox
-                .classList
-                .contains("open")
-        ) {
-
-            return;
-
-        }
-
-        if (
-            event.key === "Escape"
-        ) {
-
-            closeLightbox();
-
-        }
-
-        if (
-            event.key === "ArrowLeft"
-        ) {
-
-            previousLightboxImage();
-
-        }
-
-        if (
-            event.key === "ArrowRight"
-        ) {
-
-            nextLightboxImage();
-
-        }
-
-    }
-);
-
-
-/* MOBILE PHOTO SWIPE */
-
-let touchStartX = 0;
-let touchEndX = 0;
-
-lightbox.addEventListener(
-    "touchstart",
-    function(event) {
-
-        touchStartX =
-            event
-                .changedTouches[0]
-                .screenX;
-
-    },
-    {
-        passive: true
-    }
-);
-
-lightbox.addEventListener(
-    "touchend",
-    function(event) {
-
-        touchEndX =
-            event
-                .changedTouches[0]
-                .screenX;
-
-        const difference =
-            touchStartX
-            -
-            touchEndX;
-
-        if (
-            Math.abs(difference)
-            <
-            50
-        ) {
-
-            return;
-
-        }
-
-        if (
-            difference > 0
-        ) {
-
-            nextLightboxImage();
-
-        } else {
-
-            previousLightboxImage();
-
-        }
-
-    },
-    {
-        passive: true
-    }
-);
-
-</script>
-
-
-<div class="site-cta" aria-label="빠른 문의"><a href="tel:0415343100">전화</a><a href="https://naver.me/52RVqgJs" target="_blank" rel="noopener">길찾기</a><a class="primary" href="https://booking.naver.com/booking/13/bizes/250311" target="_blank" rel="noopener">예약</a></div>
-  <script src="storybrand.js?v=20261219-2" defer></script>
+<nav class="dock" aria-label="빠른 문의">
+ <a href="tel:0415343100"><svg class="ico ic-phone" aria-hidden="true"><use href="#i-phone"></use></svg> 전화 문의</a>
+ <a class="yellow" href="https://pf.kakao.com/_xjTGtj" target="_blank" rel="noopener"><svg class="ico ic-kakao" aria-hidden="true"><use href="#i-kakao"></use></svg> 카카오톡</a>
+ <a href="https://naver.me/52RVqgJs" target="_blank" rel="noopener"><svg class="ico ic-pin" aria-hidden="true"><use href="#i-pin"></use></svg> 길찾기</a>
+ <a class="solid" href="https://booking.naver.com/booking/13/bizes/250311" target="_blank" rel="noopener"><svg class="ico ic-calendar" aria-hidden="true"><use href="#i-calendar"></use></svg> 네이버 예약</a>
+</nav>
 </body>
-
 </html>
