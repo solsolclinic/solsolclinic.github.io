@@ -1366,6 +1366,7 @@ footer p {font-size:15px}
     .menu-key[aria-expanded="true"] span:last-child {transform:translateY(-7px) rotate(-45deg)}
     .mobile-menu.open {display:grid;grid-template-columns:1fr 1fr;position:absolute;top:100%;left:0;right:0;max-height:calc(100dvh - 150px);overflow:auto;background:#fffef7;padding:12px 4% 20px;border-top:1px solid var(--line);box-shadow:0 14px 20px #22341e25}
     .mobile-menu a {padding:12px 5px;border-bottom:1px solid var(--line);color:var(--pine);font-size:15px;font-weight:700}
+    .intro {background-image:linear-gradient(90deg,#102f1499,rgba(17,51,17,.29) 41%,transparent 57%),url("forest.webp");background-size:cover;background-position:center}
     .intro-layout {min-height:0;width:93%}
     .intro h1 {font-size:3.65vw}
     .intro-photo {width:46%}
@@ -1373,6 +1374,7 @@ footer p {font-size:15px}
     .intro-text {font-size:15px}
     .intro-actions .pill {padding:0 .72em;gap:.32em;font-size:clamp(13px,1.48vw,15px)}
     .intro-actions .ic-next {display:none}
+    .intro-copy {text-shadow:0 1px 4px #11250d9c}
     .value-grid p,.feature-grid p {font-size:clamp(13px,1.45vw,15px)}
     .value-grid h2,.feature-grid h3 {font-size:1.9vw}
     .couple {grid-template-columns:39% 61%}
@@ -1397,11 +1399,9 @@ footer p {font-size:15px}
     .logo {font-size:34px}
     .mast-actions .solid {display:none}
     .mast-actions .pill {min-height:36px;padding:0 .83em;gap:.38em;font-size:13px}
-    .intro {background:
-        linear-gradient(180deg,rgba(17,56,26,.77) 0%,rgba(20,58,20,.57) 32%,transparent 61%),
-        url("forest.webp") center/100% 100% no-repeat #446536}
+    .intro {background:#285028 url("forest-mobile.webp") center 38% / cover no-repeat}
     .intro-layout {width:100%;display:block;text-align:center}
-    .intro-copy {padding:25px 8px 0}
+    .intro-copy {padding:21px 8px 0}
     .qualification {font-size:clamp(12px,3.42vw,16px);padding:.4em .75em;font-weight:600}
     .intro h1 {font-size:clamp(24px,6.9vw,36px);margin-top:.32em;line-height:1.38}
     .intro h1 strong {font-size:1.62em}
@@ -1409,17 +1409,22 @@ footer p {font-size:15px}
     .intro-text {font-size:clamp(14px,3.6vw,17px);margin:.63em auto .3em;line-height:1.48}
     .intro-text br:first-child {display:none}
     
-    .intro-photo {position:relative;display:block;width:min(82%,375px);margin:12px auto 0;max-height:none}
+    .intro-photo {position:relative;display:block;width:min(82%,375px);margin:9px auto 0;max-height:none}
     .intro-actions {display:none}
     .value-grid,.feature-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
-    .value-grid {padding:17px 0;row-gap:23px}
+    .value-grid {padding:14px 0 17px;row-gap:19px}
     .value-grid article+article:before {top:6%;height:90%}
     .value-grid article:nth-child(3):before {display:none}
-    .value-grid article:nth-child(-n+2):after {position:absolute;bottom:-12px;left:6%;content:"";width:88%;height:1px;background:#e4e4d5}
+    .value-grid article:nth-child(-n+2):after {position:absolute;bottom:-10px;left:6%;content:"";width:88%;height:1px;background:#e4e4d5}
     .value-grid h2,.feature-grid h3 {font-size:clamp(15px,4.05vw,19px);letter-spacing:-.05em}
     .value-grid p,.feature-grid p {font-size:clamp(12px,3.42vw,15px);line-height:1.5;letter-spacing:-.042em}
     .value-grid .ico {width:35px;height:30px}
-    .garden {background-size:100% 100%;background-position:center}
+    .garden {position:relative;isolation:isolate;background:linear-gradient(180deg,#f3f4de,#fbf7e9 27%,#fbf7e9 75%,#f0f2dd)}
+    .garden:before,.garden:after {content:"";position:absolute;z-index:-1;left:0;right:0;height:48vw;
+        background:url("ivory.webp") center / cover no-repeat;pointer-events:none;
+        -webkit-mask-image:linear-gradient(black 53%,transparent);mask-image:linear-gradient(black 53%,transparent)}
+    .garden:before {top:0}
+    .garden:after {bottom:0;transform:rotate(180deg)}
     .features {padding-top:28px}
     .features h2 {font-size:clamp(23px,6vw,30px);margin:.35em 0 .72em}
     .eyebrow {font-size:15px}
