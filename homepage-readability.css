@@ -1,0 +1,82 @@
+/* SolSol Clinic homepage readability layer — loaded last on index.html */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:"Malgun Gothic","맑은 고딕","Apple SD Gothic Neo",system-ui,sans-serif!important;font-size:16px!important;line-height:1.75!important;letter-spacing:-.02em!important;color:#29382f!important;font-synthesis:none}
+body :where(h1,h2,h3,h4,strong,b,button,input,textarea,select,a){font-family:"Malgun Gothic","맑은 고딕","Apple SD Gothic Neo",system-ui,sans-serif}
+body :where(h1,h2,h3,h4){color:#243b2d;font-weight:800;letter-spacing:-.04em;word-break:keep-all;line-height:1.4}
+body :where(p,li,span){word-break:keep-all;overflow-wrap:break-word}
+body p{line-height:1.8}
+html body .home-couple{background:#f5f2e8!important;padding:0!important}
+html body .home-couple-grid{width:min(calc(100% - 48px),1240px)!important;max-width:1240px!important;margin:0 auto!important;display:grid!important;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)!important;align-items:center!important;gap:clamp(28px,5vw,72px)!important;padding:42px 0!important}
+html body .home-couple-photo{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;height:auto!important;min-height:0!important;overflow:hidden!important;border:0!important;border-radius:18px!important;background:transparent!important;box-shadow:none!important}
+html body .home-couple-photo img{display:block!important;width:100%!important;height:clamp(230px,27vw,340px)!important;min-width:0!important;object-fit:cover!important;object-position:center top!important;mix-blend-mode:normal!important;border:0!important;border-radius:12px!important;background:#e8e8df!important}
+html body .home-couple-copy{padding:12px 0!important;color:#29382f!important}
+html body .home-couple-copy .section-kicker{margin:0 0 12px!important;color:#426f50!important;font-size:15px!important;font-weight:800!important;letter-spacing:-.02em!important}
+html body .home-couple-copy h2{margin:0 0 18px!important;color:#203b2b!important;font-size:clamp(29px,3.1vw,42px)!important;line-height:1.42!important;letter-spacing:-.045em!important;font-weight:800!important}
+html body .home-couple-copy p:not(.section-kicker){margin:0 0 22px!important;color:#4d5b50!important;font-size:16px!important;line-height:1.9!important}
+html body .home-couple-copy .button{display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:48px!important;padding:0 24px!important;border-radius:999px!important;font-size:15px!important;font-weight:700!important}
+html body section.home-trust-strip{display:block!important;padding:25px 0!important;background:#eeefe5!important;border-top:1px solid #d9dfd2!important;border-bottom:1px solid #d9dfd2!important;color:#243b2d!important}
+html body section.home-trust-strip .container.home-trust-grid{width:min(calc(100% - 48px),1240px)!important;max-width:1240px!important;margin:0 auto!important;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:0!important}
+html body section.home-trust-strip .home-trust-grid>div{display:flex!important;min-width:0!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:5px!important;padding:12px 14px!important;text-align:center!important;border:0!important;border-right:1px solid #d1d8ca!important}
+html body section.home-trust-strip .home-trust-grid>div:last-child{border-right:0!important}
+html body section.home-trust-strip .home-trust-grid strong{display:block!important;color:#1e482f!important;font-size:clamp(16px,1.35vw,20px)!important;font-weight:800!important;line-height:1.45!important;letter-spacing:-.035em!important;opacity:1!important}
+html body section.home-trust-strip .home-trust-grid span{display:block!important;color:#46564a!important;font-size:14px!important;font-weight:500!important;line-height:1.6!important;opacity:1!important}
+html body .home-contact-strip{background:#faf9f3!important;border-bottom:1px solid #e4e5da!important;padding:20px 0!important}
+html body .home-contact-grid{width:min(calc(100% - 48px),1240px)!important;max-width:1240px!important;margin:0 auto!important;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:0!important}
+html body .home-contact-grid>div{min-width:0!important;padding:10px 18px!important;border-right:1px solid #dedfd5!important}
+html body .home-contact-grid>div:last-child{border-right:0!important}
+html body .home-contact-grid b{display:block!important;margin-bottom:7px!important;color:#244832!important;font-size:16px!important;font-weight:800!important}
+html body .home-contact-grid span,html body .home-contact-grid a{color:#4d594f!important;font-size:14px!important;line-height:1.75!important}
+html body .clinic-gallery{background:#fff!important}
+html body .clinic-gallery .section-head{max-width:100%!important}
+html body .clinic-gallery .section-kicker{color:#54765b!important;font-size:13px!important;font-weight:800!important;letter-spacing:.04em!important}
+html body .clinic-gallery .section-head h2{color:#243b2d!important;font-size:clamp(28px,3vw,38px)!important;line-height:1.4!important;letter-spacing:-.04em!important;font-weight:800!important}
+html body .clinic-gallery .section-head p{color:#566258!important;font-size:16px!important;line-height:1.8!important}
+html body .clinic-gallery .slide-card{background:#f7f8f4!important;border:1px solid #e0e5dc!important;border-radius:18px!important}
+html body .clinic-gallery .slide-image{display:block!important;width:100%!important;height:clamp(190px,19vw,260px)!important;object-fit:cover!important}
+html body .clinic-gallery .slide-caption{padding:18px 20px 20px!important}
+html body .clinic-gallery .slide-caption strong{color:#263b2e!important;font-size:17px!important;line-height:1.5!important;font-weight:800!important}
+html body .clinic-gallery .slide-caption span{color:#566258!important;font-size:14px!important;line-height:1.75!important}
+html body .clinic-gallery .gallery-hint{color:#667168!important;font-size:13px!important}
+@media(max-width:900px){
+ html body .home-couple-grid{grid-template-columns:minmax(0,1fr)!important;gap:24px!important;padding:32px 0!important}
+ html body .home-couple-photo{max-width:620px!important;margin:0 auto!important}
+ html body .home-couple-photo img{height:clamp(220px,36vw,310px)!important}
+ html body section.home-trust-strip .container.home-trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ html body section.home-trust-strip .home-trust-grid>div:nth-child(2){border-right:0!important}
+ html body section.home-trust-strip .home-trust-grid>div:nth-child(n+3){border-top:1px solid #d1d8ca!important}
+ html body .home-contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ html body .home-contact-grid>div:nth-child(2){border-right:0!important}
+ html body .home-contact-grid>div:nth-child(n+3){border-top:1px solid #dedfd5!important}
+ html body .clinic-gallery .slide-card{flex-basis:calc((100% - 18px)/2)!important}
+}
+@media(max-width:600px){
+ body{font-size:15px!important}
+ html body .home-couple-grid,html body .home-contact-grid,html body section.home-trust-strip .container.home-trust-grid{width:calc(100% - 32px)!important}
+ html body .home-couple-grid{padding:26px 0!important;gap:18px!important}
+ html body .home-couple-photo{gap:8px!important;border-radius:12px!important}
+ html body .home-couple-photo img{height:220px!important;border-radius:9px!important}
+ html body .home-couple-copy{padding:0 2px!important}
+ html body .home-couple-copy .section-kicker{font-size:13px!important;margin-bottom:8px!important}
+ html body .home-couple-copy h2{font-size:27px!important;line-height:1.42!important;margin-bottom:12px!important}
+ html body .home-couple-copy p:not(.section-kicker){font-size:14px!important;line-height:1.85!important;margin-bottom:16px!important}
+ html body section.home-trust-strip{padding:14px 0!important}
+ html body section.home-trust-strip .home-trust-grid>div{padding:12px 7px!important}
+ html body section.home-trust-strip .home-trust-grid strong{font-size:15px!important}
+ html body section.home-trust-strip .home-trust-grid span{font-size:12px!important;line-height:1.55!important}
+ html body .home-contact-grid>div{padding:12px 10px!important}
+ html body .home-contact-grid b{font-size:14px!important}
+ html body .home-contact-grid span,html body .home-contact-grid a{font-size:12px!important;line-height:1.65!important;word-break:keep-all!important}
+ html body .clinic-gallery{padding:48px 0!important}
+ html body .clinic-gallery .section-head h2{font-size:27px!important}
+ html body .clinic-gallery .section-head p{font-size:14px!important}
+ html body .clinic-gallery .slide-card{flex-basis:88%!important}
+ html body .clinic-gallery .slide-image{height:210px!important}
+ html body .clinic-gallery .slide-caption{padding:14px 15px 16px!important}
+ html body .clinic-gallery .slide-caption strong{font-size:16px!important}
+ html body .clinic-gallery .slide-caption span{font-size:13px!important}
+}
+@media(max-width:360px){
+ html body .home-couple-photo img{height:185px!important}
+ html body .home-couple-copy h2{font-size:24px!important}
+ html body section.home-trust-strip .home-trust-grid strong{font-size:14px!important}
+}
