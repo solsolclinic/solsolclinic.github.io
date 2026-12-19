@@ -80,7 +80,7 @@ nav.menu{scrollbar-width:thin}
 }
 
 
-.treatment-feature-link{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:900px;margin:18px auto 0;padding:18px 22px;background:#f4f8f4;border:1px solid #e0e9e1;border-radius:14px;color:#365b42}
+.treatment-feature-link{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:900px;margin:18px auto 0;padding:18px 22px;background:#f4f8f4;border:1px solid #e0e9e1;border-radius:14px;color:#365b42}
 .treatment-feature-link strong{font-size:15px}
 .treatment-feature-link a{font-weight:800;white-space:nowrap}
 @media(max-width:650px){.treatment-feature-link{align-items:flex-start;flex-direction:column;padding:17px}.treatment-feature-link a{white-space:normal}}
