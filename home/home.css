@@ -1275,7 +1275,6 @@ h1, h2, .section-head h2, .feature-grid h3 {font-family:var(--title);font-weight
 .qualification {display:inline-flex;align-items:center;margin:0;padding:.42em .95em;font-size:clamp(16px,1.56vw,21px);line-height:1.35;font-weight:600;letter-spacing:-.04em;background:linear-gradient(100deg,#142d09a8,#27491677);border:1px solid #f3f7cba6;border-radius:2em;box-shadow:0 1px 5px #1e390e29}
 .intro h1 {margin:.16em 0 0;line-height:1.31;font-size:clamp(34px,3.39vw,46px);letter-spacing:-.05em;white-space:nowrap;text-shadow:0 3px 6px #0e200aac}
 .intro h1 strong {font-size:1.54em;font-weight:700;line-height:1.23;letter-spacing:-.045em}
-.seal {display:inline-block;font-size:.43em;font-weight:700;line-height:1;vertical-align:.43em;color:#ffede1;background:#981d16;box-shadow:inset 0 0 0 1px #b82e21,inset 0 0 0 2px #e5ac89a1,0 2px 5px #240d0555;padding:.24em .4em .32em;border-radius:3px;margin-left:.82em;text-shadow:none;transform:rotate(-1deg)}
 .intro-text {margin:.72em 0 1em .25em;font-size:clamp(16px,1.45vw,19px);font-weight:500;line-height:1.42;letter-spacing:-.018em}
 .intro-actions {gap:clamp(7px,.8vw,12px);text-shadow:none}
 .intro-actions .pill {font-size:clamp(14px,1.35vw,18px);min-height:2.86em;padding:0 .96em;border-color:#fdfcf4e3;box-shadow:0 2px 6px #18311238}
@@ -1405,7 +1404,6 @@ footer p {font-size:15px}
     .qualification {font-size:clamp(12px,3.42vw,16px);padding:.4em .75em;font-weight:600}
     .intro h1 {font-size:clamp(24px,6.9vw,36px);margin-top:.32em;line-height:1.38}
     .intro h1 strong {font-size:1.62em}
-    .seal {margin-left:.6em;vertical-align:.51em}
     .intro-text {font-size:clamp(14px,3.6vw,17px);margin:.63em auto .3em;line-height:1.48}
     .intro-text br:first-child {display:none}
     
