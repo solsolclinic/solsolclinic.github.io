@@ -457,3 +457,61 @@ section.home-trust-strip .home-trust-grid span{display:block!important;color:#52
  section.home-trust-strip .home-trust-grid>div:nth-child(2){border-right:0!important}
  section.home-trust-strip .home-trust-grid>div:nth-child(n+3){border-top:1px solid #deded2!important}
 }
+
+
+/* Final responsive navigation and homepage layout QA */
+@media(max-width:1360px){
+  header .nav{min-height:76px!important;gap:16px!important}
+  header .nav-menu{display:none!important}
+  header .mobile-menu-button{display:flex!important;flex:0 0 44px!important}
+  header .mobile-menu{
+    display:none;
+    position:absolute!important;top:calc(100% + 1px)!important;
+    left:0!important;right:0!important;width:100%!important;
+    max-height:calc(100vh - 88px)!important;overflow-y:auto!important;
+    z-index:1200!important;
+    background:#faf9f3!important;border:1px solid #e3e5da!important;
+    border-top:0!important;box-shadow:0 16px 32px rgba(35,55,40,.14)!important;
+  }
+  header .mobile-menu.open{
+    display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    column-gap:18px!important;padding:10px 22px 16px!important;
+  }
+  header .mobile-menu a{min-width:0!important;white-space:normal!important}
+}
+@media(max-width:700px){
+  header .nav{min-height:68px!important}
+  header .brand img{width:118px!important;max-height:58px!important;object-fit:contain!important}
+  header .mobile-menu.open{grid-template-columns:1fr!important;padding:8px 16px 14px!important}
+  header .mobile-menu a{padding:12px 7px!important}
+  .home-values .container.home-values-grid{width:calc(100% - 28px)!important}
+  section.home-trust-strip .container.home-trust-grid{width:calc(100% - 28px)!important}
+  .home-contact-grid{width:calc(100% - 28px)!important}
+}
+@media(min-width:1361px){
+  header .nav-menu{display:flex!important}
+  header .mobile-menu-button{display:none!important}
+  header .mobile-menu{display:none!important}
+}
+
+/* Keep the approved light clinic-facts strip even when older theme rules load */
+html body section.home-trust-strip{
+  background:#f7f5eb!important;background-color:#f7f5eb!important;
+  background-image:none!important;color:#263b2d!important;
+}
+html body section.home-trust-strip .home-trust-grid{
+  display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  width:min(calc(100% - 48px),1240px)!important;max-width:1240px!important;
+  margin:0 auto!important;
+}
+html body section.home-trust-strip .home-trust-grid strong{
+  color:#244d32!important;opacity:1!important;font-weight:800!important;
+}
+html body section.home-trust-strip .home-trust-grid span{
+  color:#525d52!important;opacity:1!important;
+}
+@media(max-width:800px){
+ html body section.home-trust-strip .home-trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;width:calc(100% - 28px)!important}
+ html body section.home-trust-strip .home-trust-grid>div:nth-child(2){border-right:0!important}
+ html body section.home-trust-strip .home-trust-grid>div:nth-child(n+3){border-top:1px solid #deded2!important}
+}
