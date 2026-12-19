@@ -59,3 +59,22 @@ nav.menu{scrollbar-width:thin}
 .hero-quick-secondary{background:#f1f6f2;color:#315c3d!important;border:1px solid #dfe9e1}
 .hero-quick-links a:hover{transform:translateY(-1px);filter:brightness(.98)}
 @media(max-width:650px){.hero-quick-links{display:grid;grid-template-columns:1fr}.hero-quick-links a{width:100%;min-height:48px}}
+
+
+/* StoryBrand: calm, uncluttered patient journey on homepage */
+.home-journey{padding:76px 0;background:#f7faf7}
+.home-journey .section-head{max-width:720px;margin:0 auto 30px;text-align:center}
+.journey-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.journey-grid article{background:#fff;border:1px solid #e3ebe4;border-radius:18px;padding:25px;box-shadow:0 6px 22px rgba(35,62,42,.045)}
+.journey-grid article>span{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#edf4ee;color:#365b42;font-size:13px;font-weight:900}
+.journey-grid h3{margin:14px 0 8px;font-size:19px;color:#2e4634}
+.journey-grid p{margin:0;color:#5d6a60;font-size:15px;line-height:1.8}
+.journey-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:25px}
+@media(max-width:760px){
+ .home-journey{padding:48px 0}
+ .journey-grid{grid-template-columns:1fr;gap:12px}
+ .journey-grid article{padding:20px}
+ .journey-grid h3{font-size:17px}
+ .journey-actions{display:grid;grid-template-columns:1fr}
+ .journey-actions .button{width:100%;text-align:center}
+}
