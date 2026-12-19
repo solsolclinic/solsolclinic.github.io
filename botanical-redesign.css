@@ -307,3 +307,99 @@ footer a{color:#fff}
  .hero-couple-portraits{height:260px;border-width:5px}
  .home-trust-grid{gap:14px}
 }
+
+
+/* 2026-12-19 reference homepage layout */
+.hero.hero-korean.solsol-home-hero{
+ min-height:0!important;
+ background:
+  radial-gradient(ellipse at 78% 20%,rgba(242,242,210,.30),transparent 38%),
+  linear-gradient(105deg,#315e4d 0%,#709477 58%,#dfe9d7 100%)!important;
+}
+.hero.hero-korean.solsol-home-hero:before{
+ background:
+  radial-gradient(ellipse at 8% 8%,rgba(225,236,187,.25),transparent 23%),
+  linear-gradient(90deg,rgba(25,67,52,.38),rgba(36,80,61,.08) 68%,rgba(255,255,255,.02))!important;
+}
+.hero.hero-korean.solsol-home-hero .hero-grid{
+ min-height:370px!important;padding:30px 0!important;
+ grid-template-columns:1fr 1fr!important;gap:24px!important;
+}
+.hero.hero-korean.solsol-home-hero .hero-copy{padding:20px 0!important;max-width:590px!important}
+.hero.hero-korean.solsol-home-hero .hero-kicker{font-size:15px!important;color:#fff8df!important;letter-spacing:0!important}
+.hero.hero-korean.solsol-home-hero .couple-label{font-size:12px!important;margin-bottom:12px!important}
+.hero.hero-korean.solsol-home-hero h1{font-size:clamp(36px,4.1vw,54px)!important;line-height:1.28!important;margin-bottom:15px!important}
+.hero.hero-korean.solsol-home-hero .hero-description{font-size:14px!important;line-height:1.75!important}
+.hero-couple-portraits{
+ height:350px!important;max-width:530px!important;width:100%!important;
+ border:0!important;border-radius:0!important;background:transparent!important;
+ box-shadow:none!important;overflow:hidden!important;
+}
+.hero-couple-portraits img{
+ object-fit:contain!important;object-position:center bottom!important;
+ mix-blend-mode:normal!important;
+}
+.hero-couple-portraits img+img{border-left:0!important}
+.home-values{padding:22px 0!important;background:#faf8ef!important}
+.home-values-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.home-values-grid article{text-align:center;padding:8px 18px;border-right:1px solid #e5e2d6}
+.home-values-grid article:last-child{border-right:0}
+.value-icon{display:block;color:#637d43;font-size:32px;line-height:1.2;margin-bottom:5px}
+.home-values-grid h3{margin:4px 0 3px;font-size:17px;color:#26392c}
+.home-values-grid p{margin:0;font-size:12px;line-height:1.6;color:#62685f}
+.sb-featured{padding:38px 0 44px!important;background:linear-gradient(180deg,#edf2e8,#f8f6ed)!important}
+.sb-featured .sb-eyebrow{text-align:center}
+.sb-featured h2{text-align:center;margin:4px 0 22px!important}
+.sb-featured h2:after{display:none!important}
+.sb-featured-intro{display:none!important}
+.sb-featured-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important}
+.sb-featured-grid a{padding:19px 16px!important;border-radius:16px!important;text-align:center!important;min-height:160px}
+.sb-featured-grid span{font-size:11px!important}
+.sb-featured-grid strong{font-size:17px!important}
+.sb-featured-grid small{font-size:12px!important;line-height:1.55!important}
+.sb-featured-grid b{font-size:11px!important}
+.home-couple{background:#f5f2e8!important}
+.home-couple-grid{padding:24px 0!important;grid-template-columns:.85fr 1.15fr!important}
+.home-couple-photo{min-height:245px!important;height:245px!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}
+.home-couple-photo img{height:245px!important;object-fit:contain!important;object-position:center bottom!important;mix-blend-mode:multiply}
+.home-couple-photo img+img{border:0!important}
+.home-couple-copy{padding:20px 5% 20px 8%!important}
+.home-couple-copy h2{font-size:clamp(25px,3vw,36px)!important;line-height:1.4!important;margin:7px 0 10px!important}
+.home-couple-copy p:not(.section-kicker){font-size:13px!important;line-height:1.7!important;margin-bottom:12px!important}
+.home-trust-strip{padding:12px 0!important;background:#f5f2e8!important;border-top:1px solid #e5e0d1!important;border-bottom:1px solid #e5e0d1!important}
+.home-trust-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:0!important}
+.home-trust-grid>div{text-align:center;padding:6px 10px;border-right:1px solid rgba(67,86,62,.18)}
+.home-trust-grid>div:last-child{border:0}
+.home-trust-grid strong{display:block;color:#365b42!important;font-size:13px!important}
+.home-trust-grid span{font-size:11px!important;color:#687166!important}
+.home-contact-strip{padding:14px 0!important;background:#f9f7ef!important}
+.home-contact-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.home-contact-grid>div{padding:4px 14px;border-right:1px solid #e6e2d8}
+.home-contact-grid>div:last-child{border:0}
+.home-contact-grid b{display:block;color:#2f4938;font-size:13px;margin-bottom:3px}
+.home-contact-grid span{display:block;color:#59645a;font-size:11px;line-height:1.55}
+.home-contact-grid a{color:inherit}
+@media(max-width:800px){
+ .hero.hero-korean.solsol-home-hero .hero-grid{grid-template-columns:1fr!important;gap:8px!important;padding:30px 0 18px!important}
+ .hero-couple-portraits{height:280px!important;max-width:460px!important}
+ .home-values-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .home-values-grid article{padding:12px 8px;border-right:0;border-bottom:1px solid #e5e2d6}
+ .home-values-grid article:nth-child(odd){border-right:1px solid #e5e2d6}
+ .home-values-grid article:nth-child(n+3){border-bottom:0}
+ .sb-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .home-couple-grid{grid-template-columns:1fr!important;padding:22px 0!important}
+ .home-couple-photo{height:250px!important;min-height:250px!important}
+ .home-couple-photo img{height:250px!important}
+ .home-couple-copy{padding:20px 10px 10px!important}
+ .home-trust-grid,.home-contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .home-trust-grid>div:nth-child(2),.home-contact-grid>div:nth-child(2){border-right:0}
+ .home-trust-grid>div:nth-child(-n+2),.home-contact-grid>div:nth-child(-n+2){border-bottom:1px solid rgba(67,86,62,.18)}
+}
+@media(max-width:480px){
+ .hero.hero-korean.solsol-home-hero .hero-grid{padding:24px 0 12px!important}
+ .hero.hero-korean.solsol-home-hero h1{font-size:36px!important}
+ .hero-couple-portraits{height:235px!important}
+ .sb-featured-grid a{padding:15px 10px!important;min-height:155px}
+ .home-values-grid h3{font-size:15px}
+ .home-values-grid p{font-size:11px}
+}
