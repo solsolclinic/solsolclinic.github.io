@@ -1,0 +1,142 @@
+/* SOLSOL BOTANICAL HANOK — refined Korean natural identity */
+:root{
+ --green-deep:#294b3a;--green-main:#527663;--green-soft:#e9f0e9;--green-pale:#f4f5ef;
+ --cream:#f8f6ef;--white:#fffefa;--text:#26372e;--sub:#68736b;--line:#e3e5da;
+ --shadow:0 18px 50px rgba(38,61,46,.09);
+ --site-ink:#26372e;--site-green:#365e48;--site-green-2:#78917d;--site-line:#e3e5da;
+ --sb-ink:#26372e;--sb-green:#365e48;--sb-soft:#edf2eb;--sb-line:#e1e7dd;--sb-muted:#68736b;
+}
+html{scroll-padding-top:88px}
+body{background:#f8f7f1;color:#29382f;font-family:"Noto Serif KR","Nanum Myeongjo",serif;line-height:1.82;letter-spacing:-.018em}
+body,button,input{font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+h1,h2,h3,.hero h1,.philosophy-title h2{font-family:"Noto Serif KR","Nanum Myeongjo",serif;letter-spacing:-.055em;color:#293b30}
+.container{width:min(1160px,calc(100% - 52px))}
+header{background:rgba(250,249,243,.94);border-bottom:1px solid rgba(64,91,69,.13);backdrop-filter:blur(18px)}
+.nav{min-height:82px;gap:22px}
+.brand img{width:154px}
+.nav-menu{gap:clamp(10px,1.4vw,21px);font-size:13px;color:#435448}
+.nav-menu a{white-space:nowrap}
+.nav-menu a:hover{color:#78917d}
+.mobile-menu{background:#faf9f3;border-color:#e3e5da}
+.mobile-menu a{border-color:#e8e8df}
+.button{background:#365e48;border-color:#365e48;box-shadow:0 6px 16px rgba(42,76,54,.12);letter-spacing:-.02em}
+.button.soft{background:#edf1e9;border-color:#dce4d8;color:#365e48}
+.button.light{background:rgba(255,254,250,.82);border-color:#d9dfd4;color:#344b3b}
+.button:hover{box-shadow:0 10px 24px rgba(42,76,54,.14)}
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:48px 0 70px;background:linear-gradient(112deg,#f4f3e9 0%,#f8f7f0 48%,#e8eee6 100%)}
+.hero:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 82% 14%,rgba(151,177,151,.24),transparent 36%),radial-gradient(ellipse at 8% 90%,rgba(189,199,174,.2),transparent 30%);pointer-events:none}
+.hero:after{content:"";position:absolute;z-index:-1;right:-5%;bottom:-100px;width:48%;height:290px;border:1px solid rgba(91,126,99,.13);border-radius:50%;transform:rotate(-12deg);box-shadow:0 -22px 0 -21px rgba(91,126,99,.14),0 -46px 0 -45px rgba(91,126,99,.12)}
+.hero-grid{grid-template-columns:1fr 1.04fr;min-height:570px;background:transparent;border:0;border-radius:0;box-shadow:none;overflow:visible;gap:42px;align-items:center}
+.hero-copy{position:relative;z-index:2;padding:48px 12px 48px 0}
+.hero-kicker{color:#69836e;font-size:12px;letter-spacing:.13em;font-weight:800}
+.couple-label{background:#e8eee5;color:#46664e;border:1px solid #d8e2d5;border-radius:3px;padding:7px 13px;font-size:12px;letter-spacing:.03em}
+.hero h1{font-size:clamp(39px,4.6vw,58px);line-height:1.34;letter-spacing:-.07em;margin:0 0 22px}
+.hero-description{color:#58675d;font-size:15px;line-height:2}
+.hero-expertise{color:#46634d;font-size:14px;line-height:1.9}
+.hero-local{color:#788078;font-size:12px}
+.hero-buttons{gap:10px;margin-top:27px}
+.hero-image{position:relative;min-height:520px;border-radius:48% 48% 12px 12px / 36% 36% 12px 12px;overflow:hidden;background:#dfe7dd;box-shadow:0 22px 55px rgba(40,64,47,.14)}
+.hero-image:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(44,70,50,.02),rgba(39,65,47,.12));pointer-events:none}
+.hero-image:after{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.65);border-radius:inherit;pointer-events:none;z-index:2}
+.hero-image img{min-height:520px;object-fit:cover;object-position:center;filter:saturate(.78) contrast(.96)}
+section{padding:88px 0;scroll-margin-top:88px}
+.section-kicker,.sb-eyebrow{color:#7b927b;letter-spacing:.14em;font-size:11px}
+.section-head h2,.sb-featured h2{font-family:"Noto Serif KR","Nanum Myeongjo",serif;font-size:clamp(27px,3.3vw,39px);letter-spacing:-.06em;color:#2d4033}
+.section-head p{color:#68736b}
+.home-journey{background:#eff1e9;padding:70px 0}
+.home-journey .section-head{text-align:left;max-width:720px}
+.journey-grid article{background:rgba(255,254,250,.82);border:1px solid #e1e4d9;border-radius:4px 22px 4px 22px;box-shadow:none;padding:27px}
+.journey-grid article>span{background:#e6ede3;color:#48684f}
+.journey-grid h3{font-family:"Noto Serif KR","Nanum Myeongjo",serif;color:#304535}
+.journey-grid p{color:#68736b}
+.sb-featured{background:#faf9f3;padding:88px 0}
+.sb-featured-grid a{background:#fffefa;border:1px solid #e5e5db;border-radius:4px 22px 4px 22px;box-shadow:0 7px 24px rgba(42,61,45,.035)}
+.sb-featured-grid a:hover{border-color:#a8b8a4;box-shadow:var(--shadow)}
+.sb-featured-grid span{color:#81947c}
+.sb-featured-grid strong{font-family:"Noto Serif KR","Nanum Myeongjo",serif;color:#2d4033}
+.sb-featured-grid b{color:#496c51}
+.home-trust-strip{background:#365744;border:0;padding:24px 0}
+.home-trust-grid strong{color:#fff;font-size:15px}
+.home-trust-grid span{color:rgba(255,255,255,.72)}
+.philosophy{background:#f7f5ed}
+.philosophy-card{position:relative;overflow:hidden;background:linear-gradient(115deg,#e9eee5,#f7f6ef 68%);border:1px solid #e0e4d9;border-radius:5px 30px 5px 30px;padding:clamp(30px,5vw,60px);box-shadow:0 12px 38px rgba(44,65,48,.05)}
+.philosophy-card:after{content:"松";position:absolute;right:22px;top:-50px;color:rgba(88,121,91,.055);font-family:serif;font-size:230px;line-height:1;pointer-events:none}
+.philosophy-title,.philosophy-text{position:relative;z-index:1}
+.philosophy-title h2{font-size:clamp(30px,3.8vw,46px);line-height:1.5}
+.story-title{color:#45654c}
+.philosophy-text p{color:#59665c;line-height:2}
+.book-launch-section{background:linear-gradient(120deg,#ecefe6,#f8f6ee);padding:88px 24px}
+.book-launch-inner{max-width:1160px;gap:55px}
+.book-launch-text h2{font-family:"Noto Serif KR","Nanum Myeongjo",serif;color:#304536}
+.book-launch-kicker{color:#71866e}
+.book-launch-button{background:#365e48;box-shadow:0 8px 22px rgba(42,76,54,.14)}
+.book-launch-image img{border-radius:4px 28px 4px 28px;box-shadow:0 20px 50px rgba(45,61,46,.15)}
+.doctors{background:#f8f7f1}
+.doctor-intro{background:#edf1e9;border:1px solid #dfe5d9;border-radius:4px 18px 4px 18px;color:#59685c}
+.doctor-intro strong{color:#365e48}
+.doctor-grid{gap:24px}
+.doctor-card{background:#fffefa;border:1px solid #e3e5da;border-radius:4px 24px 4px 24px;box-shadow:0 12px 34px rgba(43,62,47,.06)}
+.doctor-photo{height:420px;background:#e9ebe4}
+.doctor-body h3{font-family:"Noto Serif KR","Nanum Myeongjo",serif;color:#304536}
+.badge{background:#edf1e9;border-color:#dfe6dc;color:#45664d}
+.doctor-card details{background:#f9f8f2;border-color:#e5e6dc}
+.doctor-card summary{color:#45664d}
+.broadcast{background:#eff1e9}
+.broadcast-card,.slide-card{background:#fffefa;border-color:#e2e5da;border-radius:4px 20px 4px 20px}
+.broadcast-play{color:#365e48}
+.broadcast-video-button{background:#edf1e9;color:#365e48;border-color:#dfe6dc}
+.treatments{background:#f7f5ed}
+.treatment-card{background:#fffefa;border:1px solid #e4e5da;border-radius:4px 20px 4px 20px}
+.treatment-number,.more-link{color:#66836a}
+.treatment-card h3{font-family:"Noto Serif KR","Nanum Myeongjo",serif;color:#304536}
+.clinic-gallery{background:#f8f7f1}
+.slide-image{filter:saturate(.82)}
+.health{background:#eff1e9}
+.health-card{background:#fffefa;border-color:#e1e5da;border-radius:4px 24px 4px 24px;box-shadow:0 12px 32px rgba(43,62,47,.05)}
+.health-card h2{font-family:"Noto Serif KR","Nanum Myeongjo",serif;color:#304536}
+.information{background:#f8f7f1}
+.info-card{background:#fffefa;border-color:#e2e5da;border-radius:4px 22px 4px 22px}
+.info-card h3{font-family:"Noto Serif KR","Nanum Myeongjo",serif;color:#304536}
+.info-row{border-color:#ecece4}
+footer{background:#304c3a;color:#e7ece4;border:0}
+footer .footer-notice{color:#b9c5b9}
+footer a{color:#fff}
+.site-cta{border-color:#e1e5db;background:rgba(250,249,243,.96)}
+.site-cta a{background:#edf1e9;color:#365e48}
+.site-cta a.primary{background:#365e48;color:#fff}
+@media(max-width:900px){
+ .nav{gap:12px}.nav-menu{gap:10px;font-size:12px}
+ .hero-grid{gap:25px;min-height:500px}.hero-image,.hero-image img{min-height:470px}
+}
+@media(max-width:800px){
+ .container{width:min(calc(100% - 30px),1160px)}
+ .nav{min-height:70px}.brand img{width:122px}
+ .hero{padding:28px 0 45px}
+ .hero-grid{grid-template-columns:1fr;gap:0;min-height:0}
+ .hero-copy{padding:32px 8px 27px}
+ .hero h1{font-size:clamp(34px,8vw,43px);line-height:1.4}
+ .hero-description{font-size:14px}
+ .hero-image{min-height:0;height:300px;border-radius:5px 80px 5px 80px}
+ .hero-image img{height:300px;min-height:300px}
+ section{padding:58px 0}
+ .home-journey{padding:52px 0}
+ .home-journey .section-head{text-align:center}
+ .journey-grid{gap:11px}
+ .journey-grid article{border-radius:4px 18px 4px 18px}
+ .philosophy-card{border-radius:4px 22px 4px 22px}
+ .doctor-photo{height:330px}
+ .book-launch-section{padding:60px 16px}
+ .book-launch-inner{gap:32px}
+ .site-cta{background:rgba(250,249,243,.98)}
+}
+@media(max-width:480px){
+ .container{width:calc(100% - 28px)}
+ .hero-copy{padding:28px 4px 24px}
+ .hero h1{font-size:34px}
+ .hero-buttons{display:grid;grid-template-columns:1fr 1fr}
+ .hero-buttons .button{width:100%;padding:0 10px;font-size:13px}
+ .hero-image,.hero-image img{height:240px;min-height:240px}
+ .doctor-photo{height:290px}
+ .health-card{padding:28px 19px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
