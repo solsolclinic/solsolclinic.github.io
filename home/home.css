@@ -1243,7 +1243,7 @@ h1, h2, .section-head h2, .feature-grid h3 {font-family:var(--title);font-weight
 .mast {position:sticky;z-index:1000;top:0;background:#fcfbf4;box-shadow:0 1px 0 #45522c13}
 .navigation,.desktop-nav,.mast-actions,.intro-actions,.pill,.logo {display:flex;align-items:center}
 .navigation {width:min(91%,1190px);min-height:clamp(70px,6vw,82px);justify-content:space-between;gap:16px}
-.logo {font-size:clamp(38px,3.55vw,47px);gap:.11em;flex-shrink:0;mix-blend-mode:multiply;filter:saturate(.86) brightness(.89)}
+.logo {font-size:clamp(38px,3.55vw,47px);gap:.11em;flex-shrink:0;mix-blend-mode:multiply;filter:saturate(.86) contrast(1.08)}
 .logo-symbol,.logo-text {display:block;background:url("../logo.jpg") no-repeat}
 .logo-symbol {width:1em;height:1em;border-radius:50%;background-size:2.72em auto;background-position:center -.338em}
 .logo-text {width:2.97em;height:1em;background-size:4.1em auto;background-position:center -2.289em}
@@ -1254,7 +1254,7 @@ h1, h2, .section-head h2, .feature-grid h3 {font-family:var(--title);font-weight
 .desktop-nav a:hover,.mobile-menu a:hover,.desktop-nav a:focus-visible {color:#3b762c;text-decoration:underline;text-underline-offset:6px}
 .submenu {visibility:hidden;opacity:0;position:absolute;top:95%;left:50%;transform:translateX(-50%);min-width:150px;padding:7px;background:#fffef9;border:1px solid #e1e3d4;border-radius:12px;box-shadow:0 10px 28px #13311525;transition:opacity .15s}
 .submenu a {padding:10px 14px;text-align:center;font-size:.95em}
-.desktop-nav>div:hover .submenu,.desktop-nav>div:focus-within .submenu {visibility:visible;opacity:1}
+.desktop-nav>div:not(.dismissed):hover .submenu,.desktop-nav>div:not(.dismissed):focus-within .submenu {visibility:visible;opacity:1}
 .mast-actions {gap:10px}
 .pill {display:inline-flex;justify-content:center;gap:.46em;min-height:2.72em;padding:0 1em;background:var(--paper);border-radius:3em;border:1px solid #567443;color:var(--pine);box-shadow:0 2px 5px #22350b19;font-size:clamp(14px,1.25vw,17px);white-space:nowrap;font-weight:700;letter-spacing:-.045em;transition:transform .2s,box-shadow .2s}
 .pill:hover {transform:translateY(-2px);box-shadow:0 4px 10px #0a1b111e}

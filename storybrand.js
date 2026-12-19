@@ -18,7 +18,7 @@
  const section=document.createElement("section");
  section.className="sb-next";
  section.setAttribute("aria-labelledby","sb-next-title");
- section.innerHTML='<div class="sb-next-inner"><h2 id="sb-next-title"></h2><p class="sb-lead"></p><div class="sb-actions"><a href="https://booking.naver.com/booking/13/bizes/250311" target="_blank" rel="noopener">네이버 예약 확인하기</a><a class="secondary" href="tel:0415343100">전화로 문의하기 041-534-3100</a><a class="secondary" href="https://pf.kakao.com/_xjTGtj" target="_blank" rel="noopener">카카오톡 문의</a><a class="secondary" href="clinic-guide.html">처음 방문 안내</a></div><p class="sb-disclaimer">진료 방법과 처방은 개인의 증상과 건강 상태에 따라 달라집니다. 갑작스럽거나 심한 증상은 필요한 의학적 평가를 먼저 받으시기 바랍니다.</p></div>';
+ section.innerHTML='<div class="sb-next-inner"><h2 id="sb-next-title"></h2><p class="sb-lead"></p><div class="sb-actions"><a href="https://map.naver.com/p/entry/place/1505214096?placePath=%2Fbooking" target="_blank" rel="noopener">네이버 예약 확인하기</a><a class="secondary" href="tel:0415343100">전화로 문의하기 041-534-3100</a><a class="secondary" href="https://pf.kakao.com/_xjTGtj" target="_blank" rel="noopener">카카오톡 문의</a><a class="secondary" href="clinic-guide.html">처음 방문 안내</a></div><p class="sb-disclaimer">진료 방법과 처방은 개인의 증상과 건강 상태에 따라 달라집니다. 갑작스럽거나 심한 증상은 필요한 의학적 평가를 먼저 받으시기 바랍니다.</p></div>';
  section.querySelector("h2").textContent=data[0];
  section.querySelector(".sb-lead").textContent=data[1];
  const footer=document.querySelector("footer");

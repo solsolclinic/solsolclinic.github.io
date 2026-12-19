@@ -22,6 +22,21 @@ document.addEventListener('keydown', event => {
 });
 window.matchMedia('(min-width: 1021px)').addEventListener?.('change', () => setMenu(false));
 
+// Close the flyout as soon as the visitor follows a section link.
+document.querySelectorAll('.desktop-nav > div').forEach(group => {
+    const reset = () => group.classList.remove('dismissed');
+    group.addEventListener('pointerenter', reset);
+    group.addEventListener('focusin', reset);
+    group.addEventListener('click', event => {
+        if (event.target.closest('a')) group.classList.add('dismissed');
+    });
+    group.addEventListener('keydown', event => {
+        if (event.key !== 'Escape') return;
+        group.querySelector('a').focus();
+        group.classList.add('dismissed');
+    });
+});
+
 /* BROADCAST SLIDER */
 const broadcastSlider =
     document.getElementById("broadcastSlider");
