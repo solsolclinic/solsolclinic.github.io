@@ -56,3 +56,16 @@
 - 건강정보는 일반적인 교육 목적이며 개인별 진단이나 치료를 대체하지 않습니다.
 - 치료 효과를 보장하거나 특정 치료를 모든 환자에게 권하지 않습니다.
 - 의료진 자격, 진료분야, 연구 근거와 주의사항을 명확히 구분합니다.
+
+
+## 환자 여정 안내
+- 처음 방문 안내: https://solsolclinic.github.io/clinic-guide.html
+- 건강정보 허브: https://solsolclinic.github.io/health-library.html
+- 한의학 Q&A: https://solsolclinic.github.io/oriental-medicine-qa.html
+- 공황장애 상세 건강정보: https://solsolclinic.github.io/panic-clinic.html
+
+## 콘텐츠 작성 및 의료정보 원칙
+- 홈페이지의 건강정보는 일반적인 정보 제공 목적이며 개인별 진단이나 치료를 대신하지 않습니다.
+- 의료진의 자격과 경력은 확인 가능한 사실에 한해 소개합니다.
+- 한의학적 설명과 현대의학적 진단 개념은 동일한 것으로 단정하지 않습니다.
+- 치료 효과를 보장하거나 특정 치료가 모든 사람에게 적합하다고 표현하지 않습니다.
