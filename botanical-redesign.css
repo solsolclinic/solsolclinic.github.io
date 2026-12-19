@@ -515,3 +515,38 @@ html body section.home-trust-strip .home-trust-grid span{
  html body section.home-trust-strip .home-trust-grid>div:nth-child(2){border-right:0!important}
  html body section.home-trust-strip .home-trust-grid>div:nth-child(n+3){border-top:1px solid #deded2!important}
 }
+
+
+/* Strengthen visibility of the clinic facts directly below the couple introduction */
+html body section.home-trust-strip{
+  background:#f1f0e5!important;
+  border-top:1px solid #d9ddcf!important;
+  border-bottom:1px solid #d9ddcf!important;
+  padding:28px 0!important;
+}
+html body section.home-trust-strip .home-trust-grid>div{
+  padding:10px 16px!important;
+  border-right:1px solid #d2d7c9!important;
+}
+html body section.home-trust-strip .home-trust-grid>div:last-child{border-right:0!important}
+html body section.home-trust-strip .home-trust-grid strong{
+  color:#173e2a!important;
+  font-size:20px!important;
+  line-height:1.45!important;
+  font-weight:800!important;
+  letter-spacing:-.035em!important;
+  text-shadow:none!important;
+}
+html body section.home-trust-strip .home-trust-grid span{
+  color:#3f4c42!important;
+  font-size:15px!important;
+  line-height:1.65!important;
+  font-weight:500!important;
+  margin-top:5px!important;
+}
+@media(max-width:800px){
+ html body section.home-trust-strip{padding:18px 0!important}
+ html body section.home-trust-strip .home-trust-grid>div{padding:12px 8px!important}
+ html body section.home-trust-strip .home-trust-grid strong{font-size:16px!important}
+ html body section.home-trust-strip .home-trust-grid span{font-size:13px!important}
+}
