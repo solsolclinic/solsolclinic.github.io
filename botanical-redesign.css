@@ -140,3 +140,31 @@ footer a{color:#fff}
  .health-card{padding:28px 19px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Korean celadon-inspired visual identity: stronger, unmistakable but quiet */
+.hero{background:#eef3ed!important;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:url("celadon-pattern.svg") no-repeat right 4% center/ min(49vw,610px) auto,linear-gradient(115deg,#edf3ed 0%,#f7f6ee 62%,#e5eee8 100%)!important;opacity:.92;z-index:-1}
+.hero:after{display:none!important}
+.hero-grid{display:grid!important;grid-template-columns:1fr 1.05fr!important;gap:clamp(28px,5vw,72px)!important;min-height:590px!important;padding:26px 0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important}
+.hero-copy{padding:44px 10px 44px 0!important}
+.hero-image{min-height:510px!important;height:510px!important;border-radius:4px 90px 4px 90px!important;border:1px solid rgba(103,145,129,.34)!important;padding:10px!important;background:rgba(255,255,255,.35)!important;box-shadow:0 22px 48px rgba(45,80,63,.13)!important}
+.hero-image:after{inset:10px!important;border:1px solid rgba(255,255,255,.8)!important;border-radius:0 78px 0 78px!important}
+.hero-image img{height:488px!important;min-height:488px!important;border-radius:0 78px 0 78px!important;object-fit:cover!important}
+.hero h1{font-size:clamp(38px,4.3vw,55px)!important;line-height:1.42!important}
+.couple-label{background:#e3eee8!important;border-color:#c9ddd3!important;color:#3e6d5b!important}
+.hero-kicker{color:#527d6c!important}
+.hero-expertise{color:#416b59!important}
+.section-head h2:after,.sb-featured h2:after{content:"";display:block;width:64px;height:3px;margin:18px 0 0;background:linear-gradient(90deg,#6c9a87,#d7e4dc)}
+.home-journey{background:#edf2eb!important}
+.home-trust-strip{background:#315b49!important}
+.philosophy-card{background:linear-gradient(120deg,#e9f0e9,#f7f5ed)!important}
+.philosophy-card:after{width:min(38%,330px)!important;aspect-ratio:1!important;background:url("celadon-pattern.svg") center/contain no-repeat!important;opacity:.18!important}
+.doctor-card,.treatment-card,.health-card,.info-card{border-color:#dce7df!important}
+@media(max-width:800px){
+ .hero-grid{grid-template-columns:1fr!important;min-height:0!important;padding:0!important;gap:18px!important}
+ .hero:before{background:url("celadon-pattern.svg") no-repeat right -70px top 10px/300px auto,linear-gradient(135deg,#edf3ed,#f8f6ef 72%)!important}
+ .hero-copy{padding:34px 6px 22px!important}
+ .hero-image{height:300px!important;min-height:300px!important;border-radius:4px 55px 4px 55px!important}
+ .hero-image img{height:278px!important;min-height:278px!important;border-radius:0 45px 0 45px!important}
+}
+@media(max-width:480px){.hero-image{height:245px!important;min-height:245px!important}.hero-image img{height:223px!important;min-height:223px!important}}
