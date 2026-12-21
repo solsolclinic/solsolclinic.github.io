@@ -5,19 +5,36 @@
     const facets = [...document.querySelectorAll('[data-filter]')];
     const normalize = s => s.normalize('NFC').toLowerCase().replace(/[\s·,./?!()\-]/g, '');
     const aliases = [
-        ['교통사고','자동차사고','교통 사고 후유증'],['불면','수면','잠이','잠을','잠들','잠은'],
+        ['교통사고','자동차사고','교통 사고 후유증','차사고'],['불면','불면증','수면','잠이','잠을','잠들','잠은'],
         ['생리통','월경통'],['아이','어린이','소아'],['보약','기력'],['콧물','비염','재채기'],
-        ['소화불량','소화가','소화기','체기','체했'],['산후','출산'],['불안','공황'],
-        ['요통','허리'],['경추','목통증','목과어깨','일자목'],['비급여','가격','비용'],
-        ['카톡','카카오톡'],['오시는길','위치','주소','길찾기'],['진료시간','영업시간','운영시간']
+        ['소화불량','소화가','소화기','체기','체했','더부룩'],['산후','출산'],['불안','공황'],
+        ['요통','허리'],['경추','목통증','목과어깨','일자목','목이아플','목이뻐근'],['비급여','가격','비용'],
+        ['카톡','카카오톡','카톡채널','카카오채널'],['오시는길','위치','주소','길찾기'],['진료시간','영업시간','운영시간','몇시까지','몇시에열어요'],
+        ['알러지','알레르기'],['전화번호','연락처','전화문의'],
+        ['비급여비용','비급여진료비','진료비용'],['주차','주차장','주차위치','주차가능','주차비','무료주차'],
+        ['머리통증','두통'],['허리디스크','요추디스크'],['카카오톡문의','카톡문의','카카오톡채널']
     ].map(set => set.map(normalize));
+    // Search only for the user's topic. These phrases never select a diagnosis.
+    function topic(query) {
+        if (/^잠(이|을)?(잘)?(안(와|오|올)|못자|못들|안들)/.test(query) ||
+            /^잠들기(어려|힘들)/.test(query)) return '불면';
+        if (/^(소화(가)?(잘)?안|체했|속이더부룩)/.test(query)) return '소화불량';
+        if (/^(자다(가)?|새벽에|잠(이|에서)?)(자꾸|자주)?깨/.test(query)) return '자주깨요';
+        const pain = /^(머리|허리|목|어깨|손목|발목|배)(이|가)?(너무|자주|계속)?(아파|아프|아픈|아플|통증|뻐근)/.exec(query);
+        if (pain) return ({머리:'두통',배:'복통',목:'목통증'})[pain[1]] || pain[1];
+        return query;
+    }
     const groups = [...document.querySelectorAll('[data-group]')].map(group => ({
         group,
         details:group.querySelector('details'),
         count:group.querySelector('h2 span, summary span'),
         links:[...group.querySelectorAll('li')].map(item => ({
             item,
-            key:normalize(item.textContent + ' ' + item.dataset.terms)
+            title:normalize(item.textContent),
+            // Avoid matching every article in a broad section such as '두통 · 통증'.
+            key:normalize((group.dataset.group === 'column'
+                ? item.textContent.replace(/^두통 · 통증/, '통증 ').replace(/^마음건강 · 수면/, '마음건강 ')
+                : item.textContent) + ' ' + item.dataset.terms)
         }))
     }));
     let filter = 'all';
@@ -29,15 +46,16 @@
             if (word === '잠') return ['수면','잠','불면'];
             return aliases.find(list => list.includes(word)) || [word];
         }
-        const phrase = terms(query);
+        const subject = topic(query);
+        const phrase = [...new Set([query, ...terms(subject)])];
         const words = parts.map(terms);
         let total = 0;
         for (const {group, links, count, details} of groups) {
             let found = 0;
             const include = filter === 'all' || group.dataset.group === filter;
-            for (const {item,key} of links) {
-                const match = !raw || (!!query && (phrase.some(term => key.includes(term))
-                    || words.every(list => list.some(word => key.includes(word)))));
+            for (const {item,key,title} of links) {
+                const match = !raw || query === title || (!!query && (phrase.some(term => key.includes(term))
+                    || (subject === query && words.length > 1 && words.every(list => list.some(word => key.includes(word))))));
                 item.hidden = !include || !match;
                 if (!item.hidden) found++;
             }

@@ -19,6 +19,27 @@
     const box = byId('lightbox');
     const video = byId('videoModal');
     const frame = byId('videoFrame');
+    const source = byId('videoSource');
+    // Large gallery originals are needed only near their actual on-screen position.
+    const pending = document.querySelectorAll('[data-slide-src]');
+    if (pending.length) {
+        function loadSlide(img) {
+            img.src = img.dataset.slideSrc;
+            img.removeAttribute('data-slide-src');
+        }
+        const observer = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
+            for (const entry of entries) {
+                if (!entry.isIntersecting) continue;
+                loadSlide(entry.target);
+                observer.unobserve(entry.target);
+            }
+        }, {rootMargin: '260px 0px'}) : null;
+        pending.forEach(img => {
+            img.hidden = false;
+            if (observer) observer.observe(img);
+            else loadSlide(img);
+        });
+    }
     const photos = Array.from(document.querySelectorAll('[data-image]'));
     let active, previous, photoIndex;
     const background = document.querySelectorAll('body > header, body > main, body > footer, body > nav, .ss-skip');
@@ -35,6 +56,7 @@
         active.classList.remove('open');
         if (active === video) {
             frame.removeAttribute('src');
+            source.removeAttribute('href');
             byId('videoModalTitle').textContent = '';
         }
         background.forEach(el => el.inert = false);
@@ -53,6 +75,7 @@
     for (const button of document.querySelectorAll('[data-video-id]')) {
         button.addEventListener('click', () => {
             const {videoId, videoTitle} = button.dataset;
+            source.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(videoId);
             frame.src = 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) + '?autoplay=1&rel=0';
             byId('videoModalTitle').textContent = frame.title = videoTitle || '방송 건강상식 영상';
             show(video, button);
@@ -89,7 +112,7 @@
         if (active === box && e.key === 'ArrowLeft') photo(photoIndex - 1);
         if (active === box && e.key === 'ArrowRight') photo(photoIndex + 1);
         if (e.key === 'Tab' && active) {
-            const controls = active.querySelectorAll('button, iframe');
+            const controls = active.querySelectorAll('button, iframe, a[href]');
             const start = controls[0], end = controls[controls.length - 1];
             if (e.shiftKey && document.activeElement === start) { e.preventDefault(); end.focus(); }
             if (!e.shiftKey && document.activeElement === end) { e.preventDefault(); start.focus(); }

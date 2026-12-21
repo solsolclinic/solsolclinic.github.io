@@ -1,6 +1,6 @@
 # 솔솔한의원 (Solsol Korean Medicine Clinic)
 
-> 충청남도 아산시 배방읍 모산로 91, 1층에 위치한 한의원입니다. 한의학박사·한방신경정신과 전문의 이승환 대표원장과 한의학석사·한의사·수의사 정보은 원장이 함께 진료합니다. 전문적으로 살피고 정직하게 설명하는 진료를 지향합니다.
+> 충청남도 아산시 배방읍 모산로 91, 1층에 위치한 한의원입니다. 한의학박사·한방신경정신과 전문의 이승환 대표원장과 한의학석사·한의사·수의사 정보은 원장이 함께 진료합니다.
 
 ## 공식 정보
 - 공식 홈페이지: https://solsolclinic.github.io/
@@ -9,10 +9,11 @@
 - 대표전화: 041-534-3100
 - 진료시간: 평일 09:00–13:00, 14:00–19:30 / 토요일 09:00–13:00
 - 휴진: 일요일 및 공휴일
+- 주차: 건물 뒤편 한의원 전용 주차장 무료, 길 건너 배방읍 행정복지센터 부설주차장(배방로 38) 최초 2시간 무료
 - 지도: https://naver.me/52RVqgJs
-- 네이버 예약: https://booking.naver.com/booking/13/bizes/250311
+- 네이버 예약: https://map.naver.com/p/entry/place/1505214096?placePath=%2Fbooking
 - 네이버 블로그: https://blog.naver.com/solsolclinic3100
-- 카카오톡 채널: http://pf.kakao.com/_xjTGtj
+- 카카오톡 채널: https://pf.kakao.com/_xjTGtj
 
 ## 의료진
 - 이승환 대표원장: 한의학박사, 한방신경정신과 전문의
@@ -31,6 +32,8 @@
 - 보약: https://solsolclinic.github.io/herbal-tonic-clinic.html
 
 ## 건강정보
+- 건강정보 찾기: https://solsolclinic.github.io/health-library.html
+- 한의학 Q&A: https://solsolclinic.github.io/oriental-medicine-qa.html
 - 건강칼럼 모음: https://solsolclinic.github.io/columns.html
 - 방송 건강상식: https://solsolclinic.github.io/broadcast.html
 - 비급여 진료비용 안내: https://solsolclinic.github.io/non-benefit.html
@@ -40,48 +43,3 @@
 - 홈페이지의 건강정보는 일반적인 정보 제공 목적이며 개인별 진단이나 치료를 대신하지 않습니다.
 - 진료시간과 예약 가능 여부는 방문 전에 전화 또는 네이버 예약 페이지에서 확인해 주세요.
 - 이 파일은 사이트 내용을 빠르게 파악하기 위한 보조 안내이며, 검색엔진 노출이나 AI 답변 인용을 보장하지 않습니다.
-
-
-## 건강정보 허브
-- 건강정보 전체 모음: https://solsolclinic.github.io/health-library.html
-- 한의학 진료실 Q&A: https://solsolclinic.github.io/oriental-medicine-qa.html
-- 공황장애: https://solsolclinic.github.io/panic-clinic.html
-- 심신클리닉: https://solsolclinic.github.io/mind-clinic.html
-- 소화기 클리닉: https://solsolclinic.github.io/digestive-clinic.html
-- 통증 클리닉: https://solsolclinic.github.io/pain-clinic.html
-- 자동차사고 후유증: https://solsolclinic.github.io/traffic-accident.html
-- 알레르기 클리닉: https://solsolclinic.github.io/allergy-clinic.html
-
-## 콘텐츠 원칙
-- 건강정보는 일반적인 교육 목적이며 개인별 진단이나 치료를 대체하지 않습니다.
-- 치료 효과를 보장하거나 특정 치료를 모든 환자에게 권하지 않습니다.
-- 의료진 자격, 진료분야, 연구 근거와 주의사항을 명확히 구분합니다.
-
-
-## 환자 여정 안내
-- 처음 방문 안내: https://solsolclinic.github.io/clinic-guide.html
-- 건강정보 허브: https://solsolclinic.github.io/health-library.html
-- 한의학 Q&A: https://solsolclinic.github.io/oriental-medicine-qa.html
-- 공황장애 상세 건강정보: https://solsolclinic.github.io/panic-clinic.html
-
-## 콘텐츠 작성 및 의료정보 원칙
-- 홈페이지의 건강정보는 일반적인 정보 제공 목적이며 개인별 진단이나 치료를 대신하지 않습니다.
-- 의료진의 자격과 경력은 확인 가능한 사실에 한해 소개합니다.
-- 한의학적 설명과 현대의학적 진단 개념은 동일한 것으로 단정하지 않습니다.
-- 치료 효과를 보장하거나 특정 치료가 모든 사람에게 적합하다고 표현하지 않습니다.
-
-
-## 솔솔한의원의 안내 방식
-- 홈페이지의 방문자는 자신의 증상과 궁금증을 해결하려는 주인공이며, 의료진은 상태를 살펴보고 선택지를 설명하는 안내자입니다.
-- 진료 과정은 현재 상태와 불편을 정리하고, 필요한 진료와 평가를 진행한 뒤, 개인의 상태에 맞는 관리 방향을 상담하는 순서로 안내합니다.
-- 홈페이지의 예약·전화 안내는 진료를 강요하는 표현이 아니라 방문 전 필요한 정보를 확인하고 문의할 수 있는 선택지입니다.
-- 특정 치료 결과를 보장하거나 모든 사람에게 동일한 치료가 적합하다고 안내하지 않습니다.
-- 주요 진료 페이지에는 네이버 예약, 전화 문의, 처음 방문 안내로 이어지는 다음 단계 안내가 제공됩니다.
-
-
-## 홈페이지 핵심 안내
-- 브랜드 방향: 전문적으로 살피고, 정직하게 설명하는 부부한의원
-- 핵심 진료 안내: 공황·불안·불면, 소화불량, 두통·통증, 자동차사고 후 불편
-- 초진 흐름: 현재 불편과 경과 이야기 → 상태 확인 및 필요한 평가 → 가능한 진료·관리 방향 상담
-- 진료는 개인의 증상과 건강 상태에 따라 달라지며, 필요한 경우 다른 의료기관의 평가와 치료를 함께 안내합니다.
-- 홈페이지는 일반적인 건강정보를 제공하며 개인의 진단이나 치료를 대신하지 않습니다.

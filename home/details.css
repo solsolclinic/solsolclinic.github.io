@@ -135,6 +135,7 @@
 .ss-care .hero h1,.ss-article .hero h1,.ss-article .article-heading h1 {margin:5px 0 16px;font-size:clamp(27px,3.04vw,40px);line-height:1.36;letter-spacing:-.05em;color:#263c1e}
 .ss-care .hero-lead,.ss-article .lead,.ss-article .article-lead,.ss-care .lead {margin:0;line-height:1.8;font-size:17px;color:#404b38;text-wrap:pretty}
 .ss-care .hero-note {font-size:15px;padding:13px 16px;margin-top:15px}
+.ss-care img.photo[height],.ss-care img.section-photo[height] {height:auto}
 .ss-care .hero-image {min-height:280px;position:relative}
 .ss-care .hero-image img {display:block;position:absolute;inset:0;width:100%;height:100%;min-height:0;object-fit:cover}
 .ss-care .hero-quick-links {display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
@@ -178,6 +179,8 @@
 .ss-detail .ss-qa-content .qa h2 {margin-top:0}
 .ss-arrival li strong {white-space:nowrap;color:var(--ss-green)}
 .ss-arrival small {font-size:14px;color:#58624a}
+.ss-panel .ss-arrival .ss-parking-copy {justify-content:flex-start;gap:4px 10px;margin-top:5px;font-weight:400}
+.ss-parking-copy button.ss-copy {font-size:13px;padding-inline:11px;min-height:35px}
 @media(max-width:1000px) {
  .ss-listing .video-grid,.ss-listing .column-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
  .ss-care .hero h1 br {display:none}
@@ -199,7 +202,6 @@
  .ss-listing .column-card {padding:21px}
  .ss-listing .columns-section {padding:24px 0 36px}
  .ss-detail .ss-qa-content .toc {margin:22px 0 14px}
- .ss-end .ss-ctas {display:none}
  .ss-end h2 {font-size:21px}
  .ss-end .ss-inline {margin-top:10px}
  .ss-end .ss-width {gap:4px}
@@ -210,6 +212,10 @@
  .ss-listing .column-grid,.ss-listing .video-grid {grid-template-columns:1fr}
 }
 @media(max-width:760px) {
+ .ss-end .ss-ctas {display:none}
+ .ss-group[data-group=visit] ul {grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .ss-group[data-group=visit] li a {padding:12px 10px;gap:2px;font-size:clamp(13px,3.65vw,16px)}
+ .ss-group[data-group=visit] li a svg {width:12px}
  .ss-jump a[href="#contact"] {display:none}
  .ss-filters {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;max-width:475px}
  .ss-filters button {font-size:14px;padding:4px;letter-spacing:-.04em}

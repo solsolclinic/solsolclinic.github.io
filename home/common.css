@@ -40,6 +40,11 @@ button,summary {cursor:pointer}
 .ss-wide a:hover,.ss-mobile a:hover,.ss-wide a:focus-visible,.ss-foot a:hover,button.ss-copy:hover {color:var(--ss-green);text-decoration:underline;text-underline-offset:.3em}
 .ss-sub {visibility:hidden;position:absolute;top:95%;left:50%;transform:translateX(-50%);min-width:156px;padding:7px;background:#fffef9;border:1px solid var(--ss-line);border-radius:13px;box-shadow:0 10px 28px #13311525}
 .ss-sub a {padding:10px 16px;text-align:center;font-size:.95em}
+.ss-sub {max-height:calc(100vh - var(--ss-bar) - 12px);overflow-y:auto;overscroll-behavior:contain}
+.ss-treatments {display:grid;grid-template-columns:1fr 1fr;min-width:310px}
+.ss-treatments a:first-child {grid-column:1/-1;margin:0 4px 2px;border-bottom:1px solid var(--ss-line);color:var(--ss-green)}
+.ss-treatments a {padding:10px 12px}
+.ss-treatments a:hover,.ss-treatments a:focus-visible {background:#f2f5e9;border-radius:7px}
 .ss-wide>div:not(.dismissed):hover .ss-sub,.ss-wide>div:not(.dismissed):focus-within .ss-sub {visibility:visible}
 .ss-contact,.ss-ctas {gap:10px}
 .ss-btn,button.ss-copy,.ss-hours {display:inline-flex;align-items:center;justify-content:center;gap:.43em;min-height:2.78em;padding:0 1em;background:#fffef6;border-radius:3em;border:1px solid #557241;color:var(--ss-green);box-shadow:0 2px 5px #22350b12;font-size:clamp(14px,1.25vw,17px);white-space:nowrap;font-weight:700;letter-spacing:-.045em;transition:background-color .18s,box-shadow .18s}
@@ -56,6 +61,18 @@ button,summary {cursor:pointer}
 button.ss-copy {font-size:14px;min-height:36px;gap:6px;border-color:#b5c5a2;padding:0 .85em;background:#fffef6;box-shadow:none}
 .ss-status {font-size:14px;color:var(--ss-green)}
 .ss-status:empty {display:none}
+.ss-video-caption {display:flex;align-items:center;justify-content:center;gap:4px 18px;flex-wrap:wrap;margin-top:12px}
+.ss-video-caption .video-modal-title {margin:0;color:#fff;line-height:1.5;font-size:clamp(15px,3.8vw,18px)}
+.ss-video-caption a {padding:9px 14px;background:#f8fbef;border-radius:24px;font-size:14px;font-weight:700;line-height:1.45;color:#24561d;text-decoration:none}
+.ss-video-caption a:hover {text-decoration:underline;text-underline-offset:.2em}
+@media (max-height:600px) {
+ .video-modal.open {padding:12px 58px}
+ .video-modal .video-modal-inner {width:min(100%,calc((100vh - 90px)*16/9));width:min(100%,calc((100dvh - 90px)*16/9))}
+ .video-modal .video-close {top:8px;right:7px;width:43px;height:43px}
+ .ss-video-caption {margin-top:7px}
+ .ss-video-caption .video-modal-title {font-size:14px}
+ .ss-video-caption a {padding:7px 12px}
+}
 .ss-foot {padding:32px 0 30px;background:#f1f2e7;border-top:1px solid var(--ss-line);color:#3e4935}
 .ss-foot-top,.ss-foot-middle,.ss-foot-links,.ss-foot nav {display:flex;gap:12px 24px;flex-wrap:wrap}
 .ss-foot-top,.ss-foot-middle {justify-content:space-between}
