@@ -5,10 +5,10 @@
     const facets = [...document.querySelectorAll('[data-filter]')];
     const normalize = s => s.normalize('NFC').toLowerCase().replace(/[\s·,./?!()\-]/g, '');
     const aliases = [
-        ['교통사고','자동차사고','교통 사고 후유증','차사고'],['불면','불면증','수면','잠이','잠을','잠들','잠은'],
+        ['교통사고','자동차사고','교통 사고 후유증','차사고'],['불면','불면증','수면장애','잠들기어려','잠이안와요','잠이안올때','자주깨요'],
         ['생리통','월경통'],['아이','어린이','소아'],['보약','기력'],['콧물','비염','재채기'],
         ['소화불량','소화가','소화기','체기','체했','더부룩'],['산후','출산'],['불안','공황'],
-        ['요통','허리'],['경추','목통증','목과어깨','일자목','목이아플','목이뻐근'],['비급여','가격','비용'],
+        ['요통','허리'],['목','경추','목통증','목과어깨','일자목','목이아플','목이뻐근','뒷목','목어깨'],['비급여','가격','비용'],
         ['카톡','카카오톡','카톡채널','카카오채널'],['오시는길','위치','주소','길찾기'],['진료시간','영업시간','운영시간','몇시까지','몇시에열어요'],
         ['알러지','알레르기'],['전화번호','연락처','전화문의'],
         ['비급여비용','비급여진료비','진료비용'],['주차','주차장','주차위치','주차가능','주차비','무료주차'],
@@ -43,8 +43,13 @@
         const query = normalize(raw);
         const parts = raw.split(/\s+/).map(normalize).filter(Boolean);
         function terms(word) {
-            if (word === '잠') return ['수면','잠','불면'];
+            if (word === '잠' || word === '수면') return ['수면','잠','불면'];
             return aliases.find(list => list.includes(word)) || [word];
+        }
+        // '목' on its own should not match '발목' or '손목'.
+        function includesTerm(key, term) {
+            if (term === '목') return /(^|[^발손])목/.test(key);
+            return key.includes(term);
         }
         const subject = topic(query);
         const phrase = [...new Set([query, ...terms(subject)])];
@@ -54,8 +59,8 @@
             let found = 0;
             const include = filter === 'all' || group.dataset.group === filter;
             for (const {item,key,title} of links) {
-                const match = !raw || query === title || (!!query && (phrase.some(term => key.includes(term))
-                    || (subject === query && words.length > 1 && words.every(list => list.some(word => key.includes(word))))));
+                const match = !raw || query === title || (!!query && (phrase.some(term => includesTerm(key, term))
+                    || (subject === query && words.length > 1 && words.every(list => list.some(word => includesTerm(key, word))))));
                 item.hidden = !include || !match;
                 if (!item.hidden) found++;
             }
