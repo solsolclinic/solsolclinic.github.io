@@ -179,8 +179,6 @@
 .ss-detail .ss-qa-content .qa h2 {margin-top:0}
 .ss-arrival li strong {white-space:nowrap;color:var(--ss-green)}
 .ss-arrival small {font-size:14px;color:#58624a}
-.ss-panel .ss-arrival .ss-parking-copy {justify-content:flex-start;gap:4px 10px;margin-top:5px;font-weight:400}
-.ss-parking-copy button.ss-copy {font-size:13px;padding-inline:11px;min-height:35px}
 @media(max-width:1000px) {
  .ss-listing .video-grid,.ss-listing .column-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
  .ss-care .hero h1 br {display:none}
